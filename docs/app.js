@@ -551,7 +551,7 @@ async function games(v) {
   if (!alive(v)) return;
   const name = l => tr(l === RIVAL ? "Rival" : s.levels[l - 1].name);
   view.innerHTML = `<div class="stack"><section class="intro"><h2>${T`Your games`}</h2><p class="measure">${list.length ? T`Every game is saved with all its moves. Open one to see where it was decided.` : T`Games you finish are saved here, ready to replay and review.`}</p>${list.length ? "" : `<a class="button main" href="#climb">${T`Go to the climb`}</a>`}</section>
-    ${list.length ? `<div class="sheet"><table><thead><tr><th>${T`Opponent`}</th><th>${T`Result`}</th><th class="right">${T`Moves`}</th></tr></thead><tbody>${list.map(g => `<tr><td><a class="link" href="#review/${g.id}">${name(g.level)}</a><br><span class="soft">${esc(g.at.slice(0, 10))}</span></td><td>${g.winner === DRAW ? T`Draw` : g.winner === g.human ? T`Won` : g.reason === "resigned" ? T`Resigned` : T`Lost`}${g.hints || g.undos ? `<br><span class="soft">${T`with help`}</span>` : ""}</td><td class="right">${g.moves}</td></tr>`).join("")}</tbody></table></div>` : ""}</div>`;
+    ${list.length ? `<div class="sheet"><table><thead><tr><th>${T`Opponent`}</th><th>${T`Result`}</th><th class="right">${T`Moves`}</th></tr></thead><tbody>${list.map(g => `<tr><td><a class="link" href="#review/${g.id}">${name(g.level)}</a><br><span class="soft">${new Date(g.at.replace(" ", "T") + "Z").toLocaleDateString("sv-SE")}</span></td><td>${g.winner === DRAW ? T`Draw` : g.winner === g.human ? T`Won` : g.reason === "resigned" ? T`Resigned` : T`Lost`}${g.hints || g.undos ? `<br><span class="soft">${T`with help`}</span>` : ""}</td><td class="right">${g.moves}</td></tr>`).join("")}</tbody></table></div>` : ""}</div>`;
 }
 
 async function engine(v) {
