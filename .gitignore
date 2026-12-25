@@ -1,0 +1,8 @@
+build/
+gomoku.db
+gomoku.db-journal
+main
+main.dSYM/
+.vscode/
+.github/
+.DS_Store

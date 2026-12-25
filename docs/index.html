@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gomoku</title>
+<meta name="description" content="Learn five in a row, one level at a time, against an engine that taught itself to play.">
+<meta name="theme-color" content="#d5dbb8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121a36" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gomoku">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav" aria-label="Main">
+  <a href="#climb">Climb</a>
+  <a href="#games">Games</a>
+  <a href="#engine">Engine</a>
+  <a href="#data">Data</a>
+</nav>
+<main id="view" tabindex="-1"><p class="loading">Setting up the board</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="spoken" class="hidden" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
