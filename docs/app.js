@@ -1,6 +1,6 @@
 "use strict";
 
-const VERSION = "2";
+const VERSION = "3";
 const N = 15, BLACK = 1, WHITE = 2, DRAW = 3, RIVAL = 11;
 const $ = (s, el = document) => el.querySelector(s);
 const view = $("#view");
@@ -168,6 +168,11 @@ class Board {
     const c = y * N + x;
     return this.taken.has(c) ? -1 : c;
   }
+  near(e) {
+    if (e.pointerType === "mouse" || this.aim < 0) return false;
+    const r = this.el.getBoundingClientRect(), k = 600 / r.width, [x, y] = xy(this.aim);
+    return Math.hypot((e.clientX - r.left) * k - x, (e.clientY - r.top) * k - y) < STEP * 0.8;
+  }
   down(e) {
     if (!this.turn) return;
     this.pressed = true;
@@ -179,7 +184,7 @@ class Board {
   move(e) {
     if (!this.turn || (e.pointerType !== "mouse" && !this.pressed)) return;
     const c = this.locate(e);
-    if (c !== this.aim) { this.aim = c; this.drawAim(); }
+    if (c !== this.aim && !this.near(e)) { this.aim = c; this.drawAim(); }
   }
   up(e) {
     if (!this.pressed) return;
@@ -213,10 +218,13 @@ const stonesOf = (moves, labels) => moves.map((c, i) => ({ cell: c, color: i % 2
 let visit = 0;
 const alive = v => v === visit;
 
-function stage(onPlace, side) {
+const byTouch = () => matchMedia("(pointer: coarse)").matches && settings.get("confirm", "on") === "on";
+const SLOT = '<div class="slot"><div class="say"></div><div class="place"></div></div>';
+
+function stage(kind, onPlace, side) {
   const board = new Board(onPlace);
   const el = document.createElement("div");
-  el.className = "stage";
+  el.className = "stage " + kind;
   el.append(board.el);
   const s = document.createElement("div");
   s.className = "side";
@@ -226,8 +234,7 @@ function stage(onPlace, side) {
   return { board, side: s };
 }
 function placeButton(board, holder, needed) {
-  const touch = matchMedia("(pointer: coarse)").matches && settings.get("confirm", "on") === "on";
-  board.onAim = c => { holder.innerHTML = touch && needed() ? `<button class="main" data-place ${c < 0 ? "disabled" : ""}>${c < 0 ? T`Tap the board to aim` : T`Place at ${nameOf(c)}`}</button>` : ""; };
+  board.onAim = c => { holder.innerHTML = c >= 0 && byTouch() && needed() ? `<button class="main" data-place>${T`Place at ${nameOf(c)}`}</button>` : ""; };
   holder.addEventListener("click", e => { if (e.target.closest("[data-place]")) board.commit(); });
 }
 
@@ -262,7 +269,7 @@ async function climb(v, pick) {
     }).join("");
   };
   draw();
-  list.addEventListener("click", e => { const b = e.target.closest("[data-level]"); if (!b) return; const id = Number(b.dataset.level); selected = selected === id ? 0 : id; draw(); const again = $(`[data-level="${id}"]`); if (again) again.focus(); });
+  list.addEventListener("click", e => { const b = e.target.closest("[data-level]"); if (!b) return; const id = Number(b.dataset.level); selected = selected === id ? 0 : id; const before = b.getBoundingClientRect().top; draw(); const again = $(`[data-level="${id}"]`); again.focus({ preventScroll: true }); scrollBy(0, again.getBoundingClientRect().top - before); });
   const r = s.rival;
   $("#rival").innerHTML = `<div><h2>${T`Rival`}</h2><p class="measure">${join(T`An opponent that starts as a beginner and studies the games you play against it.`, r.generation && T`It has studied ${plural(r.generation, "time")}. Your score is ${r.wins} to ${r.losses}.`)}</p></div><div class="row"><a class="button main" href="#match/11">${T`Play Rival`}</a>${r.waiting ? `<a class="button" href="#study">${T`Let it study ${plural(r.waiting, "new game")}`}</a>` : ""}</div>`;
 }
@@ -272,7 +279,7 @@ async function lesson(v, level, index = "0") {
   if (!alive(v)) return;
   const info = s.levels[level - 1];
   let i = Number(index), answered = false;
-  const { board, side } = stage(place, `<p class="soft"></p><h2></h2><p class="body"></p><div class="say" hidden></div><div class="place"></div><div class="row nav"></div>`);
+  const { board, side } = stage("lesson", place, `<div class="flow"><p class="soft"></p><h2></h2><p class="body"></p></div>${SLOT}<div class="row nav"></div>`);
   placeButton(board, $(".place", side), () => l.steps[i].answer && !answered);
   const last = () => i === l.steps.length - 1;
   function stones(extra) {
@@ -286,9 +293,10 @@ async function lesson(v, level, index = "0") {
     $("h2", side).textContent = tr(t.title);
     $(".body", side).textContent = tr(t.body);
     const say = $(".say", side);
-    say.hidden = !asks;
+    $(".slot", side).hidden = !asks;
     say.className = "say";
-    say.textContent = T`Your move. You are ${T`Black`}.`;
+    say.textContent = byTouch() ? T`Your move. Tap the board to aim.` : T`Your move. You are ${T`Black`}.`;
+    $(".flow", side).scrollTop = 0;
     board.el.style.display = t.black || t.white ? "" : "none";
     board.set({ stones: stones(), marks: cells(t.marks), turn: asks ? BLACK : 0 });
     controls(!asks);
@@ -339,10 +347,9 @@ async function puzzle(v, id) {
   if (!alive(v)) return;
   const me = p.turn, color = me === BLACK ? T`Black` : T`White`;
   let line = [], over = false;
-  const { board, side } = stage(place, `<p class="soft">${T`Level ${p.level}, puzzle ${list.findIndex(x => x.id === p.id) + 1} of ${list.length}`}</p>
-    <h2>${p.kind === "block" ? T`${color} to defend` : p.length === 1 ? T`${color} to win now` : T`${color} to win in ${p.length}`}</h2>
-    <p>${p.kind === "block" ? T`Your opponent has a forced win coming. Find the move that stops it.` : p.length === 1 ? T`Complete five in a row.` : T`Every move must make a four, until you complete five.`}</p>
-    <div class="say">${T`Your move. You are ${color}.`}</div><div class="place"></div><div class="row nav"></div>`);
+  const task = p.kind === "block" ? T`Your opponent has a forced win coming. Find the move that stops it.` : p.length === 1 ? T`Complete five in a row.` : T`Every move must make a four, until you complete five.`;
+  const { board, side } = stage("puzzle", place, `<p class="soft">${T`Level ${p.level}, puzzle ${list.findIndex(x => x.id === p.id) + 1} of ${list.length}`}</p>
+    <h2>${p.kind === "block" ? T`${color} to defend` : p.length === 1 ? T`${color} to win now` : T`${color} to win in ${p.length}`}</h2>${SLOT}<div class="row nav"></div>`);
   placeButton(board, $(".place", side), () => !over);
   const say = $(".say", side), nav = $(".nav", side);
   const all = () => [...p.moves, ...line];
@@ -351,7 +358,7 @@ async function puzzle(v, id) {
     const i = list.findIndex(x => x.id === p.id), next = list.slice(i + 1).concat(list.slice(0, i)).find(x => !x.done) || list[(i + 1) % list.length];
     nav.innerHTML = done ? `${good ? "" : `<button class="main" data-do="again">${T`Try again`}</button>`}<a class="button ${good ? "main" : ""}" href="#puzzle/${next.id}">${T`Next puzzle`}</a><a class="button" href="#puzzles/${p.level}">${T`All puzzles`}</a>` : `<button data-do="hint">${T`Show the first move`}</button><a class="button" href="#puzzles/${p.level}">${T`All puzzles`}</a>`;
   };
-  function restart() { line = []; over = false; say.className = "say"; say.textContent = T`Your move. You are ${color}.`; show({ turn: me }); buttons(false); }
+  function restart() { line = []; over = false; say.className = "say"; say.textContent = task; show({ turn: me }); buttons(false); }
   async function place(c) {
     knock();
     const before = line.slice();
@@ -412,7 +419,7 @@ async function game(v, id) {
   let g = first.game, thinking = false, quitting = false, tip = -1;
   const foe = tr(g.level === RIVAL ? "Rival" : s.levels[g.level - 1].name);
   const you = g.human === BLACK ? "b" : "w", they = g.human === BLACK ? "w" : "b";
-  const { board, side } = stage(place, `<div class="versus"><div class="seat"><span class="dot ${they}"></span><h3>${foe}</h3></div><div class="seat"><h3>${T`You`}</h3><span class="dot ${you}"></span></div></div><div class="say"></div><div class="place"></div><div class="row nav"></div>`);
+  const { board, side } = stage("game", place, `<div class="versus"><div class="seat"><span class="dot ${they}"></span><h3>${foe}</h3></div><div class="seat"><h3>${T`You`}</h3><span class="dot ${you}"></span></div></div>${SLOT}<div class="row nav"></div>`);
   placeButton(board, $(".place", side), () => !g.winner);
   const say = $(".say", side), nav = $(".nav", side);
   function show() {
@@ -498,7 +505,9 @@ async function review(v, id) {
   const g = d.game, total = g.moves.length, name = tr(g.level === RIVAL ? "Rival" : s.levels[g.level - 1].name);
   if (!total) { view.innerHTML = `<div class="intro"><h2>${T`No moves were played`}</h2><p>${T`There is nothing to review in this game.`}</p><a class="button" href="#games">${T`Back to games`}</a></div>`; return; }
   let ply = total, done = !!d.reviewed;
-  const { board, side } = stage(() => {}, `<h2>${T`You against ${name}`}</h2><p class="soft">${g.winner === DRAW ? T`A draw in ${plural(total, "move")}` : g.winner === g.human ? T`You won in ${plural(total, "move")}` : T`You lost in ${plural(total, "move")}`}</p><div class="work"></div><p class="reading"></p><input type="range" min="0" max="${total}" value="${total}" aria-label="${T`Move`}"><div class="row"><button data-by="-1">${T`Previous`}</button><button data-by="1">${T`Next`}</button><a class="button" href="#games">${T`All games`}</a></div><div class="faults"></div>`);
+  const outcome = g.winner === DRAW ? T`A draw in ${plural(total, "move")}` : g.winner === g.human ? T`You won in ${plural(total, "move")}` : T`You lost in ${plural(total, "move")}`;
+  const { board, side } = stage("review", () => {}, `<div class="flow"><div class="heading"><h2>${T`You against ${name}`}</h2><p class="soft">${outcome}</p></div><div class="work"></div><div class="faults"></div></div>
+    <p class="reading"></p><input type="range" min="0" max="${total}" value="${total}" aria-label="${T`Move`}"><div class="row nav"><button data-by="-1">${T`Earlier`}</button><button data-by="1">${T`Later`}</button><a class="button" href="#games">${T`All games`}</a></div>`);
   const work = $(".work", side), range = $("input", side);
   let chart = null, chance = [], faults = [];
   const mine = i => (i % 2 ? WHITE : BLACK) === g.human;
@@ -506,7 +515,7 @@ async function review(v, id) {
     chance = d.value.map((x, i) => Math.round(50 + 50 * (mine(i) ? x : -x)));
     chance.push(g.winner === DRAW ? 50 : g.winner === g.human ? 100 : 0);
     faults = d.value.map((x, i) => i).filter(i => mine(i) && d.best[i] !== g.moves[i] && chance[i] - chance[i + 1] >= 20);
-    chart = lineChart(chance, { height: 200, min: 0, max: 100, ticks: [0, 50, 100], tickText: t => t + "%", label: T`Your chance of winning after each move`, spots: faults, onPick: go });
+    chart = lineChart(chance, { height: innerWidth < 900 ? 150 : 200, min: 0, max: 100, ticks: [0, 50, 100], tickText: t => t + "%", label: T`Your chance of winning after each move`, spots: faults, onPick: go });
     work.replaceChildren(chart.el);
     work.insertAdjacentHTML("afterbegin", `<h3>${T`Your chance of winning`}</h3>`);
     $(".faults", side).innerHTML = faults.length ? `<h3>${T`Where it slipped`}</h3><p class="row">${faults.map(i => `<button data-ply="${i}">${T`Move ${i + 1}`}</button>`).join("")}</p>` : `<p>${g.winner === g.human ? T`No serious mistakes.` : T`No single move lost this game. The position slipped away a little at a time.`}</p>`;
@@ -573,7 +582,7 @@ async function watch(v, generation, index) {
   const g = await api("selfplay", { generation, index });
   if (!alive(v)) return;
   let shown = g.opening, playing = true;
-  const { board, side } = stage(() => {}, `<h2>${T`Generation ${g.generation} against itself`}</h2><p>${T`The first ${plural(g.opening, "stone")} were placed at random, so that every practice game is different.`}</p><p class="reading"></p><div class="row"><button data-do="pause">${T`Pause`}</button><button data-do="next" class="main">${T`Another game`}</button><a class="button" href="#engine">${T`Back to the chart`}</a></div>`);
+  const { board, side } = stage("watch", () => {}, `<h2>${T`Generation ${g.generation} against itself`}</h2><p>${T`The first ${plural(g.opening, "stone")} were placed at random, so that every practice game is different.`}</p><p class="reading"></p><div class="row nav"><button data-do="pause">${T`Pause`}</button><button data-do="next" class="main">${T`Another game`}</button><a class="button" href="#engine">${T`Back to the chart`}</a></div>`);
   if (!g.opening) $("p", side).remove();
   const show = () => {
     board.set({ stones: stonesOf(g.moves.slice(0, shown), true) });
@@ -686,6 +695,11 @@ async function route() {
     view.innerHTML = `<div class="intro"><h2>${T`That did not work`}</h2><p class="measure">${esc(e.message)}</p><a class="button main" href="#climb">${T`Back to the climb`}</a></div>`;
   }
 }
+document.addEventListener("touchmove", e => {
+  if (innerWidth >= 900 || !$(".stage") || !e.cancelable) return;
+  const area = e.target.closest(".flow, #card");
+  if (!area || area.scrollHeight <= area.clientHeight) e.preventDefault();
+}, { passive: false });
 window.addEventListener("hashchange", () => { scrollTo(0, 0); route(); });
 $(".loading").textContent = T`Setting up the board`;
 drawNav();

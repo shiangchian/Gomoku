@@ -1,4 +1,4 @@
-const VERSION = "2";
+const VERSION = "3";
 const CACHE = "gomoku-" + VERSION;
 const HEAVY = ["gomoku.wasm?v=" + VERSION, "brain.db?v=" + VERSION, "gabarito.woff2"];
 const LIGHT = ["./", "style.css", "app.js", "zh.js", "lookup.js", "worker.js", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
