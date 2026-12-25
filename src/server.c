@@ -1,3 +1,4 @@
+#define _GNU_SOURCE
 #include "gomoku.h"
 #include <arpa/inet.h>
 #include <netinet/in.h>
