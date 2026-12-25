@@ -563,14 +563,15 @@ static void rival_learn(void) {
     put("{\"step\":%d,\"of\":%d,\"done\":1,\"generation\":%ld,\"score\":%.2f}", ROUNDS + 2, ROUNDS + 2, generation, score);
 }
 
-static const char *TABLES[] = { "progress", "attempts", "games", "moves", "rival", "levels", "lessons", "puzzles", "generations", "selfplay" };
+static const char *TABLES[] = { "progress", "attempts", "games", "moves", "rival", "vocabulary", "levels", "lessons", "puzzles", "generations", "selfplay", "dictionary" };
+enum { TABLE_COUNT = sizeof TABLES / sizeof *TABLES, YOURS = 6 };
 
 static void data(void) {
     put("[");
-    for (int i = 0; i < 10; i++) {
+    for (int i = 0; i < TABLE_COUNT; i++) {
         char sql[80];
         snprintf(sql, sizeof sql, "SELECT count(*) FROM %s", TABLES[i]);
-        put("%s{\"name\":\"%s\",\"rows\":%ld,\"yours\":%d}", i ? "," : "", TABLES[i], db_int(db, sql), i < 5);
+        put("%s{\"name\":\"%s\",\"rows\":%ld,\"yours\":%d}", i ? "," : "", TABLES[i], db_int(db, sql), i < YOURS);
     }
     put("]");
 }
@@ -578,9 +579,9 @@ static void data(void) {
 static void rows(void) {
     int t = (int)num("table", 0);
     long from = num("from", 0);
-    if (t < 0 || t > 9 || from < 0) { fail("There is no such table."); return; }
+    if (t < 0 || t >= TABLE_COUNT || from < 0) { fail("There is no such table."); return; }
     char sql[160];
-    snprintf(sql, sizeof sql, "SELECT * FROM %s ORDER BY rowid %s LIMIT 25 OFFSET ?", TABLES[t], t >= 1 && t <= 4 ? "DESC" : "");
+    snprintf(sql, sizeof sql, "SELECT * FROM %s ORDER BY rowid %s LIMIT 25 OFFSET ?", TABLES[t], t >= 1 && t < YOURS ? "DESC" : "");
     Stmt *s = db_prepare(db, sql);
     bind_int(s, 1, from);
     int n = col_count(s);
@@ -604,8 +605,51 @@ static void rows(void) {
     put("]}");
 }
 
+static void dictionary(void) {
+    Stmt *s = db_prepare(db, "SELECT word, sound, part, meaning, note, example, translation, forms FROM dictionary ORDER BY word");
+    put("[");
+    for (int first = 1; db_step(s); first = 0) {
+        put(first ? "[" : ",[");
+        for (int i = 0; i < 8; i++) { if (i) put(","); put_text(col_text(s, i)); }
+        put("]");
+    }
+    db_finish(s);
+    put("]");
+}
+
+static void vocabulary(void) {
+    Stmt *s = db_prepare(db, "SELECT word, times FROM vocabulary ORDER BY at DESC, rowid DESC");
+    put("[");
+    for (int first = 1; db_step(s); first = 0) {
+        put(first ? "{\"word\":" : ",{\"word\":");
+        put_text(col_text(s, 0));
+        put(",\"times\":%ld}", col_int(s, 1));
+    }
+    db_finish(s);
+    put("]");
+}
+
+static void look_up(void) {
+    char word[40];
+    const char *p = arg("word");
+    size_t n = 0;
+    while (p && *p >= 'a' && *p <= 'z' && n < sizeof word - 1) word[n++] = *p++;
+    word[n] = 0;
+    Stmt *s = db_prepare(db, "SELECT 1 FROM dictionary WHERE word = ?");
+    bind_text(s, 1, word);
+    int known = db_step(s);
+    db_finish(s);
+    if (!known) { fail("That word is not in the dictionary."); return; }
+    s = db_prepare(db, "INSERT INTO vocabulary(word) VALUES(?) ON CONFLICT(word) DO UPDATE SET times = times + 1, at = CURRENT_TIMESTAMP");
+    bind_text(s, 1, word);
+    db_step(s);
+    db_finish(s);
+    dirty = 1;
+    put("{\"ok\":1}");
+}
+
 static void reset(void) {
-    db_exec(db, "DELETE FROM moves; DELETE FROM games; DELETE FROM attempts; DELETE FROM rival;"
+    db_exec(db, "DELETE FROM moves; DELETE FROM games; DELETE FROM attempts; DELETE FROM rival; DELETE FROM vocabulary;"
                 "UPDATE progress SET lesson = 0, solved = 0, wins = 0, losses = 0, draws = 0, passed_at = NULL");
     dirty = 1;
     put("{\"ok\":1}");
@@ -617,7 +661,7 @@ const char *api(const char *path, const char *query, int *changed) {
         { "puzzle_move", puzzle_move }, { "new_game", new_game }, { "play", play }, { "reply", reply }, { "undo", undo },
         { "resign", resign }, { "hint", hint }, { "games", games }, { "game", game }, { "review", review },
         { "engine", engine_history }, { "selfplay", selfplay }, { "rival_learn", rival_learn }, { "data", data }, { "rows", rows },
-        { "reset", reset },
+        { "dictionary", dictionary }, { "vocabulary", vocabulary }, { "look_up", look_up }, { "reset", reset },
     };
     used = 0;
     dirty = 0;

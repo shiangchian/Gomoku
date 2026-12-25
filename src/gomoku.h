@@ -144,6 +144,7 @@ int net_load(DB *db, int id, Net *n);
 void course_build(DB *db);
 void course_rate(DB *db, int threads);
 int course_check(DB *db);
+int words_load(DB *db, const char *path);
 
 void api_init(DB *db, int threads);
 const char *api(const char *path, const char *query, int *changed);

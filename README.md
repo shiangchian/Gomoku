@@ -4,7 +4,7 @@ Learn five in a row one level at a time, against an engine that taught itself to
 
 **[Play it now](https://shiangchian.github.io/Gomoku/)** on a phone or computer. Nothing to install. On a phone, use *Add to Home Screen* to keep it as an app that also works offline.
 
-![The climb, a match and a game review](screens.png)
+![The Chinese edition, a word card, a match and a game review](screens.png)
 
 ## The climb
 
@@ -17,6 +17,15 @@ There are ten levels. Each one has three steps:
 The opponents are earlier and later versions of the same engine. Level 1 knows only the rules. Level 10 is the last generation at full strength.
 
 There is also **Rival**, who starts as a beginner and studies the games you play against it.
+
+## Two editions
+
+Switch between them at the top of the climb.
+
+- **Chinese:** the whole game in Traditional Chinese
+- **English for learners:** press and hold any English word to see its Chinese meaning, pronunciation, a short explanation and an example sentence. Words inside the example can be looked up too, and every word you look up is saved to your list.
+
+The dictionary has 465 entries and covers every English word in the game.
 
 ## Run it on a Mac
 
@@ -36,8 +45,8 @@ Everything is stored in SQLite.
 
 | File | What is in it |
 |---|---|
-| `docs/brain.db` | The engine's trained weights, its rating history and practice games, the lessons and 240 puzzles |
-| `gomoku.db` | Your progress, puzzle attempts, games, moves, reviews and Rival's memory |
+| `docs/brain.db` | The engine's trained weights, its rating history and practice games, the lessons, 240 puzzles and the dictionary |
+| `gomoku.db` | Your progress, puzzle attempts, games, moves, reviews, looked-up words and Rival's memory |
 
 In the browser version, your database is saved on your device. The Data page shows every table and lets you download the file.
 
@@ -60,11 +69,12 @@ The puzzles come from its practice games. Every solution is checked by the solve
 | `src/course.c` | Lessons, puzzles, levels and ratings |
 | `src/api.c` | Game logic and database queries |
 | `src/db.c` | SQLite access and tables |
+| `src/words.txt`, `src/words.c` | The dictionary and its loader |
 | `src/server.c`, `src/wasm.c` | Desktop server and browser build |
-| `docs/` | The interface and the browser version |
+| `docs/` | The interface and the browser version. `zh.js` holds the Chinese text, `lookup.js` the word cards |
 
-To train further, run `build/gomoku train docs/brain.db 40`, then `build/gomoku course`, `build/gomoku rate` and `build/gomoku pack`.
+To train further, run `build/gomoku train docs/brain.db 40`, then `build/gomoku course`, `build/gomoku rate` and `build/gomoku pack`. After editing `src/words.txt`, run `build/gomoku words`.
 
 ## Credits
 
-Written by [shiangchian](https://github.com/shiangchian). Uses [SQLite](https://sqlite.org) and the [Gabarito](https://github.com/naipefoundry/gabarito) typeface.
+Written by [shiangchian](https://github.com/shiangchian). Uses [SQLite](https://sqlite.org) and the [Gabarito](https://github.com/naipefoundry/gabarito) typeface. Pronunciations are based on the [CMU Pronouncing Dictionary](http://www.speech.cs.cmu.edu/cgi-bin/cmudict).

@@ -163,7 +163,9 @@ int brain_schema(DB *db) {
         "CREATE INDEX IF NOT EXISTS puzzles_by_level ON puzzles(level);"
         "CREATE TABLE IF NOT EXISTS selfplay("
         " id INTEGER PRIMARY KEY, generation INTEGER, opening INTEGER, winner INTEGER, moves TEXT);"
-        "CREATE INDEX IF NOT EXISTS selfplay_by_generation ON selfplay(generation);");
+        "CREATE INDEX IF NOT EXISTS selfplay_by_generation ON selfplay(generation);"
+        "CREATE TABLE IF NOT EXISTS dictionary("
+        " word TEXT PRIMARY KEY, sound TEXT, part TEXT, meaning TEXT, note TEXT, example TEXT, translation TEXT, forms TEXT);");
 }
 
 int player_schema(DB *db) {
@@ -182,7 +184,9 @@ int player_schema(DB *db) {
         " game INTEGER REFERENCES games(id) ON DELETE CASCADE, ply INTEGER, cell INTEGER, best INTEGER, value REAL,"
         " sims INTEGER, ms INTEGER, PRIMARY KEY(game, ply));"
         "CREATE TABLE IF NOT EXISTS rival("
-        " generation INTEGER PRIMARY KEY, games INTEGER, score REAL, weights BLOB, at TEXT DEFAULT CURRENT_TIMESTAMP);");
+        " generation INTEGER PRIMARY KEY, games INTEGER, score REAL, weights BLOB, at TEXT DEFAULT CURRENT_TIMESTAMP);"
+        "CREATE TABLE IF NOT EXISTS vocabulary("
+        " word TEXT PRIMARY KEY, times INTEGER DEFAULT 1, at TEXT DEFAULT CURRENT_TIMESTAMP);");
 }
 
 int db_attach(DB *db, const char *name, const char *path) {

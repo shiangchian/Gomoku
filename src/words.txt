@@ -1,0 +1,465 @@
+a|ə|冠詞|一個|放在單數名詞前，表示「一個、某一個」。後面的字以母音發音開頭時改用 an。|She made a good move.|她下了一手好棋。|an:用在母音前
+about|əˈbaʊt|介系詞、副詞|關於；大約|說明主題是「關於什麼」；放在數字前表示「大約」。|This book is about the game.|這本書是關於這個遊戲的。|
+above|əˈbʌv|介系詞、副詞|在……上面|位置比某物高；排名比某人高也用這個字。|The chart is above the table.|圖表在表格上面。|
+acorn|ˈekɔrn|名詞|橡果|橡樹的果實，小小一顆。遊戲裡是第 2 級對手的名字。|A small acorn becomes a big tree.|小小的橡果會長成大樹。|acorns
+across|əˈkrɔs|副詞、介系詞|橫向；橫越|從一邊到另一邊。在棋盤上指橫的方向。|Five stones run across the board.|五顆棋橫越棋盤。|
+add|æd|動詞|增加；加上|把東西加進去。棋沒有增加什麼作用，就是 adds nothing。|This stone adds a new threat.|這顆棋增加了一個新的威脅。|adds,added,adding
+adjust|əˈdʒʌst|動詞|調整|做小幅度的改變，讓結果更好。|The engine adjusts itself after each game.|引擎每局之後都會調整自己。|adjusts,adjusted,adjusting
+advantage|ædˈvæntɪdʒ|名詞|優勢；有利條件|讓你比對手更有機會成功的條件。|Black has a small advantage.|黑棋有一點優勢。|advantages
+after|ˈæftɚ|介系詞、連接詞|在……之後|表示時間或順序在後面。|We review the game after we play.|我們下完棋之後覆盤。|
+again|əˈgɛn|副詞|再一次|同一件事又做一次。|Try again.|再試一次。|
+against|əˈgɛnst|介系詞|對抗；與……對戰|和某人比賽時用 play against。|I played against my friend.|我和朋友對戰。|
+aim|em|動詞、名詞|瞄準；目標|對準某個位置，或指想達到的目標。|Tap the board to aim.|點棋盤來瞄準。|aims,aimed,aiming
+all|ɔl|限定詞、代名詞|全部；所有|整個範圍，一個都不少。|All the puzzles are solved.|所有題目都解開了。|
+allow|əˈlaʊ|動詞|允許；使能夠|讓某件事可以發生。|The rules allow only one stone each turn.|規則只允許每次下一顆棋。|allows,allowed,allowing
+almost|ˈɔlˌmost|副詞|幾乎；差一點|很接近但還沒到。|I almost won.|我差一點就贏了。|
+along|əˈlɔŋ|介系詞、副詞|沿著|順著一條線的方向。|The stones run along a diagonal.|棋子沿著斜線排列。|
+already|ɔlˈrɛdi|副詞|已經|事情比現在更早就發生了。|You have already solved this puzzle.|你已經解過這一題了。|
+also|ˈɔlso|副詞|也；還|補充另一件同樣的事。|This move also stops a threat.|這一手也擋住了一個威脅。|
+always|ˈɔlˌwez|副詞|總是；永遠|每一次都這樣。|He always starts in the center.|他總是從中間開始。|
+and|ænd|連接詞|和；而且|把兩個字、兩件事連在一起。|Black and White take turns.|黑棋和白棋輪流下。|
+another|əˈnʌðɚ|限定詞、代名詞|另一個；再一個|不是這個，而是不同的或多一個。|Let me play another game.|讓我再下一局。|
+answer|ˈænsɚ|動詞、名詞|回答；回應；答案|在棋盤上，answer 指「應對」對手的威脅。|You must answer this threat.|你必須回應這個威脅。|answers,answered,answering
+any|ˈɛni|限定詞、代名詞|任何；任一|不管哪一個都可以。|Press any word to see its meaning.|按任何一個字就能看到意思。|
+apart|əˈpɑrt|副詞|分開；相隔|兩個東西之間有距離。|The two stones are one point apart.|這兩顆棋相隔一點。|
+app|æp|名詞|應用程式|application 的簡稱，裝在手機或電腦上的程式。|This game works like an app.|這個遊戲用起來就像 App。|apps
+application|ˌæpləˈkeʃən|名詞|應用程式；申請|平常簡稱 app；也指「申請」。|This application is small.|這個應用程式很小。|applications
+arrow|ˈæro|名詞|箭頭；箭|鍵盤上的方向鍵叫 arrow keys。|Use the arrow keys to aim.|用方向鍵來瞄準。|arrows
+as|æz|連接詞、介系詞|像……一樣；當作；當……時|as … as … 表示「和……一樣」；as long as 表示「只要」。|This three is as strong as that one.|這個三和那個三一樣有力。|
+ask|æsk|動詞|問；詢問|想知道答案時說出問題。|Ask one question every turn.|每一手都問自己一個問題。|asks,asked,asking
+at|æt|介系詞|在（某一點、某個時間）|用來指很明確的位置或時間點。|Place a stone at the center.|在中央放一顆棋。|
+attack|əˈtæk|動詞、名詞|進攻；攻擊|主動製造威脅，讓對手必須防守。|She attacks in two places.|她同時進攻兩個地方。|attacks,attacked,attacking
+attempt|əˈtɛmpt|名詞、動詞|嘗試|試著做一件事，不一定成功。|He solved it at the third attempt.|他第三次嘗試才解開。|attempts,attempted,attempting
+away|əˈwe|副詞|離開；去掉|離開原本的位置。give away 是「白白送掉」。|Do not give your turn away.|不要把先手白白送掉。|
+back|bæk|副詞、名詞|回去；背面|回到原來的地方。take back 是「收回、悔棋」。|I want to go back to the game.|我想回到棋局。|backs:take-backs 就是「悔棋」
+backwards|ˈbækwɚdz|副詞|倒著；向後|從結尾往開頭的方向。|Read the chain backwards.|把這串連攻倒著算。|backward
+be|bi|動詞|是；存在|最基本的動詞，表示「是什麼」或「在哪裡」。會跟著主詞改變樣子。|Be patient.|要有耐心。|am:用在 I 之後,is:用在單數主詞之後,are:用在 you 和複數主詞之後,was:is、am 的過去式,were:are 的過去式,been:過去分詞,being
+beat|bit|動詞|擊敗；打贏|後面直接接對手。過去式也是 beat。|You can beat Pebble.|你可以擊敗小石頭。|beats,beaten:過去分詞,beating
+become|bɪˈkʌm|動詞|變成；成為|從一種狀態變成另一種狀態。|An open three becomes an open four.|活三會變成活四。|becomes,became:過去式,becoming
+before|bɪˈfɔr|介系詞、連接詞|在……之前|表示時間或順序在前面。|Think before you move.|下棋之前先想一想。|
+begin|bɪˈgɪn|動詞|開始|和 start 意思相同。|The lesson begins now.|課程現在開始。|begins,began:過去式,begun:過去分詞,beginning
+beginner|bɪˈgɪnɚ|名詞|初學者；新手|剛開始學某件事的人。|Every strong player was a beginner once.|每個高手都曾經是新手。|beginners
+below|bɪˈlo|介系詞、副詞|在……下面|位置比某物低；級別較低也可以用。|Beat the level below first.|先擊敗下面那一級。|
+between|bɪˈtwin|介系詞|在……之間|在兩個東西的中間。|There is a gap between the stones.|棋子之間有一個空格。|
+big|bɪg|形容詞|大的|尺寸或程度大。|That was a big mistake.|那是個大失誤。|bigger:比較級,biggest:最高級
+bird|bɝd|名詞|鳥|有翅膀、會飛的動物。|The crane is a big bird.|鶴是一種大型鳥。|birds
+black|blæk|形容詞、名詞|黑色的；黑棋|大寫的 Black 在遊戲裡指拿黑棋的一方。|Black moves first.|黑棋先下。|
+block|blɑk|動詞、名詞|擋住；阻擋|把棋下在對手的線上，讓他連不成五顆。|Block the four now.|現在就擋住那個四。|blocks,blocked,blocking
+board|bɔrd|名詞|棋盤；板子|下棋的平面。五子棋棋盤有 15 條橫線和 15 條直線。|The board is empty.|棋盤是空的。|boards
+body|ˈbɑdi|名詞|身體；（文章的）內容|在資料表裡指課文的主要內容。|The body of the letter is short.|這封信的內容很短。|bodies
+book|bʊk|名詞|書|很多頁合在一起，可以讀的東西。|I read this book twice.|這本書我讀了兩次。|books
+both|boθ|限定詞、代名詞|兩個都|剛好兩個，而且兩個都算。|Both ends are open.|兩端都是空的。|
+brain|bren|名詞|腦；頭腦|用來思考的器官。遊戲用 brain.db 存引擎的知識。|Your brain learns from mistakes.|你的大腦會從錯誤中學習。|brains
+break|brek|動詞|打破；弄壞|讓完整的東西分開。break up 是「拆散」。|White breaks up my shape.|白棋破壞了我的棋形。|breaks,broke:過去式,breaking
+broken|ˈbrokən|形容詞|壞掉的；中斷的|broken three 是「跳三」：三顆棋中間有一個空格。|A broken three has a gap in it.|跳三的中間有一個空格。|
+browser|ˈbraʊzɚ|名詞|瀏覽器|用來看網頁的程式，例如 Safari 或 Chrome。|Open the game in your browser.|用瀏覽器打開遊戲。|browsers
+build|bɪld|動詞|建造；建立|一步一步做出來。下棋時指「發展棋形」。|Build your shape first.|先建立你的棋形。|builds,built:過去式、過去分詞,building
+but|bʌt|連接詞|但是|後面接相反或意外的內容。|I attacked, but he found the answer.|我進攻了，但他找到了應對的方法。|
+by|baɪ|介系詞|藉由；被；在……旁邊|說明用什麼方法，或是誰做的。|You can win by fours.|你可以靠連續衝四取勝。|
+can|kæn|助動詞|能；可以|表示有能力或被允許做某件事。|Can you see the winning move?|你看得出致勝的一手嗎？|could:過去式
+cannot|ˈkænɑt|助動詞|不能；無法|can 的否定，寫成一個字。|White cannot stop both threats.|白棋沒辦法同時擋住兩個威脅。|
+cell|sɛl|名詞|格子；細胞|在資料表裡指棋盤上的一個位置。|Each cell has a number.|每個格子都有一個號碼。|cells
+center|ˈsɛntɚ|名詞|中心；中央|棋盤的正中間，是很好的開局位置。|The first stone goes in the center.|第一顆棋下在中央。|centers
+chain|tʃen|名詞、動詞|一連串；鏈子|遊戲裡指一個接一個的衝四，讓對手一直被迫擋。|This chain of fours wins the game.|這一串衝四贏下了棋局。|chains,chained,chaining
+chance|tʃæns|名詞|機會；可能性|chance of winning 就是「勝率」。|You have a good chance of winning.|你有很大的機會贏。|chances
+change|tʃendʒ|動詞、名詞|改變|變得和以前不一樣。|One stone can change the game.|一顆棋就能改變棋局。|changes,changed,changing
+chart|tʃɑrt|名詞|圖表|把數字畫成線或長條，讓人一眼看懂。|The chart shows how the rating rises.|這張圖表顯示棋力怎麼上升。|charts
+check|tʃɛk|動詞、名詞|檢查；確認|仔細看是不是正確。|Check the crossing first.|先檢查交會點。|checks,checked,checking
+chess|tʃɛs|名詞|西洋棋|有國王和皇后的棋類遊戲。|She plays chess and Gomoku.|她會下西洋棋和五子棋。|
+choose|tʃuz|動詞|選擇|從幾個裡面挑一個。|Choose the best point.|選出最好的點。|chooses,chose:過去式,chosen:過去分詞,choosing
+chrome|krom|專有名詞|Chrome（谷歌的瀏覽器）|很多人用的瀏覽器。原意是閃亮的金屬「鉻」。|I use Chrome on my phone.|我在手機上用 Chrome。|
+climb|klaɪm|動詞、名詞|攀登；往上爬|在遊戲裡 the climb 指從第 1 級一路打到第 10 級。|We climb one level at a time.|我們一次爬一級。|climbs,climbed,climbing
+close|kloz|動詞、形容詞|關上；接近的|當動詞是「關閉」（尾音 z），當形容詞是「接近」（尾音 s）。|Please close the door.|請關門。|closes,closed,closing
+clump|klʌmp|名詞|一團；一叢|很多東西擠在一起。|Do not put your stones in a clump.|不要把棋子擠成一團。|clumps
+code|kod|名詞|代碼；程式碼|代表某件事的一組字或數字，也指電腦程式。|He writes code every day.|他每天寫程式。|codes
+column|ˈkɑləm|名詞|直行；直欄|棋盤或表格上由上到下的一排。橫的叫 row。|The column is free on both ends.|這條直線的兩端都是空的。|columns
+come|kʌm|動詞|來；到達|往說話的人靠近，或某件事將要發生。|A strong attack is coming.|強大的攻擊要來了。|comes,came:過去式,coming
+common|ˈkɑmən|形容詞|常見的；共同的|很多地方都看得到。|This is a common mistake.|這是常見的錯誤。|
+complete|kəmˈplit|動詞、形容詞|完成；完整的|把缺少的部分補上。|One stone completes the line.|一顆棋就完成了這條線。|completes,completed,completing
+connection|kəˈnɛkʃən|名詞|連線；關聯|遊戲裡指網路連線。|Check your phone's connection.|檢查你手機的網路連線。|connections
+continue|kənˈtɪnju|動詞|繼續|停下來之後接著做，或一直不停。|We can continue the game tomorrow.|我們明天可以繼續這盤棋。|continues,continued,continuing
+continuous|kənˈtɪnjuəs|形容詞|連續的|中間沒有停下來。|She won with continuous fours.|她用連續衝四取勝。|
+count|kaʊnt|動詞|數；算數|「算數」的意思是有效、被承認。|A line with six stones also counts.|六顆連線也算數。|counts,counted,counting
+crane|kren|名詞|鶴|脖子和腳都很長的大型鳥。遊戲裡是第 7 級對手的名字。|A white crane stands in the water.|一隻白鶴站在水裡。|cranes
+cross|krɔs|動詞|交叉；穿過|兩條線在一點相遇。|Two lines cross here.|兩條線在這裡交叉。|crosses,crossed
+crossing|ˈkrɔsɪŋ|名詞|交叉點；交會處|兩條線相遇的位置。五子棋的棋子就下在這裡。|Place the stone on the crossing.|把棋子下在交叉點上。|crossings
+damage|ˈdæmɪdʒ|名詞、動詞|損害；傷害|讓東西變壞的結果。|That mistake did a lot of damage.|那個失誤造成很大的傷害。|damages,damaged
+danger|ˈdendʒɚ|名詞|危險|可能帶來壞結果的情況。|I did not see the danger.|我沒看到危險。|dangers
+data|ˈdetə|名詞|資料；數據|存下來的數字、文字等內容。|The game keeps your data on this phone.|遊戲把你的資料存在這支手機裡。|
+database|ˈdetəˌbes|名詞|資料庫|把很多資料整理好存放的地方，之後可以快速查到。|Every move is stored in the database.|每一手都存在資料庫裡。|databases
+day|de|名詞|一天；白天|24 小時。|Play one game a day.|一天下一局。|days
+db|ˌdiˈbi|縮寫|資料庫（database 的縮寫）|常用在檔名最後，例如 gomoku.db。|The file name ends in db.|這個檔名的結尾是 db。|
+decide|dɪˈsaɪd|動詞|決定|在幾個可能中做出選擇。|One move decided the game.|一手棋決定了勝負。|decides,decided,deciding
+deeply|ˈdipli|副詞|深入地；深深地|想得很遠、很仔細。|Dragon thinks deeply.|巨龍想得很深。|deep:形容詞,deeper:比較級
+defend|dɪˈfɛnd|動詞|防守；保護|擋住對手的攻擊。|You must defend this point.|你必須守住這一點。|defends,defended,defending
+defense|dɪˈfɛns|名詞|防守|動詞 defend 的名詞。|Good defense wins many games.|好的防守能贏很多棋。|
+device|dɪˈvaɪs|名詞|裝置；設備|手機、平板、電腦都是 device。|Your games are saved on this device.|你的對局存在這台裝置上。|devices
+diagonal|daɪˈægənəl|名詞、形容詞|斜線；斜的|從一角往另一角的方向。|The diagonal is easy to miss.|斜線很容易漏看。|diagonals
+dictionary|ˈdɪkʃəˌnɛri|名詞|字典|用來查字的意思。|Look up the word in the dictionary.|在字典裡查這個字。|dictionaries
+different|ˈdɪfɚənt|形容詞|不同的|和另一個不一樣。|Try a different order.|試試不同的順序。|
+direction|dəˈrɛkʃən|名詞|方向|棋盤上一條線可以往四種方向走：橫、直和兩種斜線。|Look in every direction.|每個方向都看一看。|directions
+distract|dɪˈstrækt|動詞|使分心|讓人注意到別的地方。|The noise distracted me.|那個聲音讓我分心。|distracts,distracted,distracting
+do|du|動詞、助動詞|做；（用來形成問句和否定）|當助動詞時沒有特別意思，用來問問題或說「不」。|What do you do next?|你接下來怎麼做？|does:用在 he、she、it 之後,did:過去式,done:過去分詞；完成的,doing
+door|dɔr|名詞|門|進出房間或房子的地方。|Open the door, please.|請打開門。|doors
+double|ˈdʌbəl|形容詞|雙重的；兩倍的|同時有兩個。double three 是「雙三」。|He made a double three.|他下出了雙三。|
+down|daʊn|副詞|向下|往低的地方。up and down 是「直的方向」。|The line runs up and down.|這條線是直的。|
+download|ˈdaʊnˌlod|動詞、名詞|下載|把檔案存到自己的裝置裡。|You can download your data.|你可以下載你的資料。|downloads,downloaded,downloading
+dragon|ˈdrægən|名詞|龍|故事裡強大的動物。遊戲裡是最強的第 10 級對手。|Nobody beats the dragon easily.|沒有人能輕鬆擊敗龍。|dragons
+draw|drɔ|名詞、動詞|平手；畫|當名詞是「平手」，當動詞是「畫畫」。|The game ended in a draw.|這局以平手結束。|draws,drew:過去式,drawn:過去分詞,drawing
+each|itʃ|限定詞、代名詞|每一個|一個一個分開來看。|Each level has three steps.|每一級都有三個步驟。|
+early|ˈɝli|副詞、形容詞|早；提早|在平常或需要的時間之前。|Stop the three early.|早一點擋住三。|earlier:比較級,earliest:最高級
+easily|ˈizəli|副詞|容易地；輕鬆地|不用花很多力氣。|She solved it easily.|她輕鬆地解開了。|
+easy|ˈizi|形容詞|簡單的；容易的|不難。相反詞是 hard。|The first level is easy.|第一級很簡單。|easier:比較級,easiest:最高級
+elo|ˈilo|專有名詞|等級分（棋力分數）|用一個數字表示棋手強弱的方法，以發明人 Elo 命名。|A higher elo means a stronger player.|等級分越高，代表棋手越強。|
+else|ɛls|副詞|其他；另外|跟在 nothing、everything、what 等字後面。|There is nothing else to do.|沒有其他事要做了。|
+empty|ˈɛmpti|形容詞|空的|裡面什麼都沒有。|This point is empty.|這一點是空的。|
+end|ɛnd|名詞、動詞|末端；結束|一條線的兩頭，或事情的最後。|The game ends here.|棋局在這裡結束。|ends,ended,ending
+engine|ˈɛndʒən|名詞|引擎|讓機器動起來的部分。這裡指會下棋的程式。|The engine plays against itself.|引擎自己跟自己下棋。|engines
+enough|ɪˈnʌf|限定詞、副詞|足夠；夠|達到需要的量。|One threat is not enough.|一個威脅不夠。|
+enter|ˈɛntɚ|動詞、名詞|進入；輸入鍵|鍵盤上的 Enter 鍵用來確認。|Press Enter to place a stone.|按 Enter 下棋。|enters,entered,entering
+erase|ɪˈres|動詞|清除；擦掉|把寫好或存好的內容去掉，變成沒有。|Do not erase my games.|不要清除我的對局。|erases,erased,erasing
+every|ˈɛvri|限定詞|每一；所有的|整個範圍裡的每一個。|Every move matters.|每一手都很重要。|
+everyone|ˈɛvriˌwʌn|代名詞|每個人|所有的人。|Everyone can learn this game.|每個人都能學會這個遊戲。|
+everything|ˈɛvriˌθɪŋ|代名詞|每件事；一切|所有的事物。|Everything is ready.|一切都準備好了。|
+exact|ɪgˈzækt|形容詞|精確的|剛剛好，不多也不少。|Find the exact point.|找出精確的那一點。|
+exactly|ɪgˈzæktli|副詞|剛好；正是|完全符合，沒有差別。|You have exactly one good move.|你剛好只有一手好棋。|
+example|ɪgˈzæmpəl|名詞|例子|用來說明的樣本。|This puzzle is a good example.|這一題是很好的例子。|examples
+exist|ɪgˈzɪst|動詞|存在|真的有這個東西。|That puzzle does not exist.|那一題不存在。|exists,existed,existing
+expect|ɪkˈspɛkt|動詞|預期；期待|認為某件事會發生。|I expect a hard game.|我預期會是一場苦戰。|expects,expected,expecting
+extend|ɪkˈstɛnd|動詞|延長；延伸|讓線變得更長。|Extend your three to a four.|把你的三延伸成四。|extends,extended,extending
+face|fes|動詞、名詞|面對；臉|當動詞指「和……對戰」或「面對」。|You will face Tiger next.|你接下來會面對老虎。|faces,faced,facing
+fast|fæst|形容詞、副詞|快的；快速地|花的時間很少。|He plays fast.|他下得很快。|faster:比較級,fastest:最高級
+few|fju|限定詞|很少；幾個|a few 是「幾個」；只說 few 則強調「很少」。|It takes a few seconds.|需要幾秒鐘。|
+file|faɪl|名詞|檔案|存在電腦或手機裡的一份資料。|Your games are saved in one file.|你的對局都存在一個檔案裡。|files
+fill|fɪl|動詞|填滿；補上|把空的地方放進東西。|Fill the gap to make a four.|補上空格就形成四。|fills,filled,filling
+find|faɪnd|動詞|找到；發現|看出或得到原本不知道的東西。|Can you find the best move?|你能找到最好的一手嗎？|finds,found:過去式、過去分詞,finding
+finish|ˈfɪnɪʃ|動詞|完成；結束|把事情做到最後。|Finish the lesson first.|先完成課程。|finishes,finished,finishing
+first|fɝst|形容詞、副詞|第一的；首先|順序在最前面。|The first move is important.|第一手很重要。|
+five|faɪv|數詞|五|五子棋的目標：五顆棋連成一線。|Five in a row wins.|五顆連線就贏。|fives
+fix|fɪks|動詞|修正；修理|把錯的或壞的變好。|Fix one mistake at a time.|一次改掉一個錯誤。|fixes,fixed,fixing
+for|fɔr|介系詞|為了；給|說明目的、對象或時間長度。|This hint is for you.|這個提示是給你的。|
+force|fɔrs|動詞、名詞|迫使；力量|讓對方只能照你要的方式做。|A four forces an answer.|四會逼對手回應。|forces,forcing:形容詞用法：強制性的
+forced|fɔrst|形容詞|被迫的；必然的|forced win 是「必勝」：不管對手怎麼擋都會贏。|Black has a forced win.|黑棋已經必勝。|
+form|fɔrm|名詞、動詞|形式；狀態；形成|off form 是「狀態不好」。單字的變化也叫 form。|He is off form today.|他今天狀態不好。|forms,formed,forming
+four|fɔr|數詞|四|遊戲裡指四顆連在一起，再一顆就贏，對手一定要擋。|A four must be answered.|四一定要擋。|fours
+fox|fɑks|名詞|狐狸|尾巴蓬鬆、很聰明的動物。遊戲裡是第 4 級對手的名字。|The fox found a way in.|狐狸找到了進去的路。|foxes
+free|fri|形容詞|自由的；空著的；免費的|棋盤上指「旁邊沒有被擋住」。|Both sides are free.|兩邊都是空的。|
+friend|frɛnd|名詞|朋友|你認識而且喜歡的人。|I play with my friend every day.|我每天和朋友下棋。|friends
+from|frʌm|介系詞|從；來自|說明開始的地方或來源。|Learn from your mistakes.|從錯誤中學習。|
+full|fʊl|形容詞|滿的；完整的|沒有空位。full strength 是「全力」。|The board is full.|棋盤滿了。|
+game|gem|名詞|遊戲；一局棋|可以指整個遊戲，也可以指其中一局。|We played three games.|我們下了三局。|games
+gap|gæp|名詞|空隙；空格|兩個東西之間空著的地方。|Look for the gap in the line.|找出線中間的空格。|gaps
+generation|ˌdʒɛnɚˈeʃən|名詞|世代；一代|遊戲裡，引擎每學完一輪就是新的一代。|Each generation plays better.|每一代都下得更好。|generations
+get|gɛt|動詞|得到；變得|很常用的字。get through 是「突破」。|You get one stone each turn.|你每一手可以下一顆棋。|gets,got:過去式,getting
+give|gɪv|動詞|給|把東西交給別人。give up 是「放棄」。|Do not give up.|不要放棄。|gives,gave:過去式,given:過去分詞,giving
+go|go|動詞|去；走|移動到別的地方，或事情往某個方向發展。|Let us go home.|我們回家吧。|goes,went:過去式,gone:過去分詞；不見了,going
+goal|gol|名詞|目標|想要達到的結果。|My goal is to beat Dragon.|我的目標是擊敗巨龍。|goals
+gomoku|goˈmoku|名詞|五子棋|來自日文「五目並べ」，意思是排成五顆。|Gomoku is easy to learn.|五子棋很容易學。|
+good|gʊd|形容詞|好的|品質好或適合。比較級和最高級變化不規則。|That is a good point.|那是一個好點。|better:比較級：更好的,best:最高級：最好的
+great|gret|形容詞|很棒的；很大的|比 good 更強。|That was a great game.|那是一局很棒的棋。|greater:比較級
+happen|ˈhæpən|動詞|發生|事情出現。|What happens next?|接下來會發生什麼事？|happens,happened,happening
+hard|hɑrd|形容詞、副詞|困難的；硬的；努力地|不容易。相反詞是 easy。|This puzzle is hard.|這一題很難。|harder:比較級,hardest:最高級
+have|hæv|動詞、助動詞|有；（用來形成完成式）|表示擁有；加過去分詞表示「已經做過」。|I have three stones in a row.|我有三顆連在一起。|has:用在 he、she、it 之後,had:過去式,having
+he|hi|代名詞|他|指一個男生，當主詞用。|He plays White.|他下白棋。|him:受詞,his:他的
+help|hɛlp|動詞、名詞|幫助|讓別人更容易做到。|A hint can help you.|提示可以幫助你。|helps,helped,helping
+here|hir|副詞|這裡|說話的人所在或指著的地方。|Place your stone here.|把你的棋下在這裡。|
+heron|ˈhɛrən|名詞|蒼鷺|常站在水邊不動、很有耐心的鳥。遊戲裡是第 5 級對手的名字。|A heron can stand still for a long time.|蒼鷺可以站著不動很久。|herons
+high|haɪ|形容詞、副詞|高的；高高地|離地面遠，或數字大。|Her rating is very high.|她的等級分很高。|higher:比較級,highest:最高級
+hint|hɪnt|名詞|提示|不直接講答案，但幫你往對的方向想。|I need a hint.|我需要提示。|hints
+hold|hold|動詞|握住；守住；按住|press and hold 是「長按」。下棋時指「守住」。|White cannot hold this side.|白棋守不住這一邊。|holds,held:過去式、過去分詞,holding
+hole|hol|名詞|洞；缺口|中間空掉的地方。|There is a hole in the line.|這條線中間有個缺口。|holes
+home|hom|名詞、副詞|家；回家|住的地方。|I play this game at home.|我在家玩這個遊戲。|homes
+how|haʊ|副詞|如何；怎麼|問方法或程度。|How do you stop this three?|這個三要怎麼擋？|
+human|ˈhjumən|名詞、形容詞|人類；人類的|遊戲資料裡指「玩家」，不是引擎。|A human can beat the engine.|人類可以擊敗引擎。|humans
+hurt|hɝt|動詞|傷害；使受損|讓對方變差或覺得痛。三態同形。|This move hurts White the most.|這一手對白棋傷害最大。|hurts,hurting
+i|aɪ|代名詞|我|指自己，永遠大寫，當主詞用。|I play Black.|我下黑棋。|me:受詞,my:我的,mine:我的（東西）
+id|ˌaɪˈdi|縮寫|編號（identity 的縮寫）|用來分辨每一筆資料的號碼。|Every game has its own id.|每一局都有自己的編號。|ids
+idea|aɪˈdiə|名詞|想法；主意|腦中想到的東西。|I have a good idea.|我有一個好主意。|ideas
+identity|aɪˈdɛntɪˌti|名詞|身分|說明「是誰」或「是哪一個」。縮寫是 ID。|The number shows its identity.|這個號碼顯示它的身分。|identities
+if|ɪf|連接詞|如果|後面接條件。|If you see a four, block it.|如果看到四，就擋住它。|
+ignore|ɪgˈnɔr|動詞|忽略；不理會|看到了卻不管。|Do not ignore an open three.|不要忽略活三。|ignores,ignored,ignoring
+important|ɪmˈpɔrtənt|形容詞|重要的|影響很大，需要注意。|This is an important lesson.|這是很重要的一課。|
+in|ɪn|介系詞、副詞|在……裡面；以……方式|用來說地點、時間或狀態。in a row 是「連成一排」。|There are five in a row.|有五顆連成一排。|
+instead|ɪnˈstɛd|副詞|代替；反而|不做原本那個，改做這個。|Try this point instead.|改下這一點試試。|
+into|ˈɪntu|介系詞|進入；變成|往裡面去，或變成另一種樣子。|Turn the three into a four.|把三變成四。|
+it|ɪt|代名詞|它；這件事|指前面說過的東西或事情。|I saw the threat and stopped it.|我看到威脅，並擋住了它。|its:它的
+itself|ɪtˈsɛlf|代名詞|它自己|動作回到自己身上。|The engine teaches itself.|引擎自己教自己。|
+job|dʒɑb|名詞|工作；任務|要完成的事情。|This stone does two jobs.|這顆棋有兩個作用。|jobs
+join|dʒɔɪn|動詞|連接；加入|把兩個東西連在一起，或成為一員。|One stone joins both lines.|一顆棋把兩條線連起來。|joins,joined,joining
+just|dʒʌst|副詞|剛好；只是；剛剛|just as 是「一樣地」。|A gap is just as strong.|有空格也一樣有力。|
+kb|ˌkeˈbi|縮寫|千位元組（kilobyte 的縮寫）|檔案大小的單位。|The file is 50 KB.|這個檔案是 50 KB。|
+keep|kip|動詞|保持；留著|不改變、不丟掉。keep + 動詞 ing 是「一直做」。|Keep playing.|繼續下。|keeps,kept:過去式、過去分詞,keeping
+key|ki|名詞、形容詞|按鍵；鑰匙；關鍵的|鍵盤上的按鍵，或開門的鑰匙。|Press any key to start.|按任意鍵開始。|keys
+kilobyte|ˈkɪləˌbaɪt|名詞|千位元組|檔案大小的單位，縮寫是 KB。|This file is one kilobyte.|這個檔案是一千位元組。|kilobytes
+kind|kaɪnd|名詞、形容詞|種類；親切的|這裡指「哪一種」。|What kind of puzzle is this?|這是哪一種題目？|kinds
+know|no|動詞|知道；認識|腦中有這個資訊。開頭的 k 不發音。|I know the rules.|我知道規則。|knows,knew:過去式,known:過去分詞,knowing
+language|ˈlæŋgwɪdʒ|名詞|語言|人用來說話和寫字的方式。|She knows two languages.|她會兩種語言。|languages
+last|læst|形容詞、動詞|最後的；上一個|順序在最後面，或離現在最近的一次。|This is the last level.|這是最後一級。|
+late|let|形容詞、副詞|晚的；遲|超過需要的時間。too late 是「太遲」。|It is too late to block.|現在擋已經太遲了。|later:比較級；之後,latest:最高級
+lead|lid|動詞、名詞|領先；帶領；主動權|比分或局面比對手好。keep the lead 是「保持領先」。|Black keeps the lead.|黑棋保持領先。|leads,led:過去式、過去分詞,leading
+learn|lɝn|動詞|學習；學會|得到新的知識或能力。|I learn one word every day.|我每天學一個字。|learns,learned,learning
+leave|liv|動詞|離開；留下|走開，或讓東西留在某種狀態。|This move leaves both ends open.|這一手讓兩端都空著。|leaves,leaving
+left|lɛft|名詞、形容詞|左邊；剩下的|方向「左」；也是 leave 的過去式，指「剩下」。|The left end is blocked.|左端被擋住了。|
+length|lɛŋkθ|名詞|長度|有多長。形容詞是 long。|The length of this chain is five.|這串連攻的長度是五。|lengths
+less|lɛs|限定詞、副詞|較少的；較少地|little 的比較級，相反詞是 more。|This move does less damage.|這一手傷害比較小。|
+lesson|ˈlɛsən|名詞|一課；教訓|一次學習的內容。|The lesson has three steps.|這一課有三個步驟。|lessons
+let|lɛt|動詞|讓；允許|後面接人，再接原形動詞。三態同形。|Let me think.|讓我想一想。|lets,letting
+letter|ˈlɛtɚ|名詞|字母；信|A、B、C 都是 letter；寄給別人的信也是。|This word has five letters.|這個字有五個字母。|letters
+level|ˈlɛvəl|名詞|級別；程度|遊戲裡的關卡，共有 10 級。|Level ten is very hard.|第十級非常難。|levels
+like|laɪk|介系詞、動詞|像；喜歡|當介系詞是「像……一樣」，當動詞是「喜歡」。|I like this game.|我喜歡這個遊戲。|likes,liked,liking
+line|laɪn|名詞、動詞|線；排成一列|棋盤上的線，或連在一起的棋子。line up 是「排好」。|Five stones in a line win.|五顆棋連成一線就贏。|lines,lined,lining
+little|ˈlɪtəl|形容詞、副詞|小的；少的|a little at a time 是「一次一點點」。|Practice a little every day.|每天練習一點點。|
+live|lɪv|動詞|住；生活；存在於|也可以指資料「存放在」某處。|I live near the school.|我住在學校附近。|lives,lived,living
+load|lod|動詞|載入|把資料讀進裝置裡。|The game loads in a few seconds.|遊戲幾秒就載入了。|loads,loaded,loading
+lock|lɑk|動詞、名詞|鎖住；鎖|讓別人打不開。|The next level is locked.|下一級還鎖著。|locks,locked,locking
+long|lɔŋ|形容詞、副詞|長的；久地|as long as 是「只要」。|This is a long chain.|這是一串很長的連攻。|longer:比較級,longest:最高級
+look|lʊk|動詞|看；看起來|look at 是「看著」，look for 是「尋找」，look up 是「查」。|Look at the whole board.|看整個棋盤。|looks,looked,looking
+lose|luz|動詞|輸；失去|相反詞是 win（贏）或 find（找到）。|I do not want to lose.|我不想輸。|loses,losing
+loss|lɔs|名詞|輸；損失|動詞 lose 的名詞。|Learn from every loss.|從每次輸棋中學習。|losses
+lost|lɔst|動詞、形容詞|輸了；失去的|lose 的過去式。也可以形容「已經輸定的」。|White lost the game.|白棋輸了這局。|
+lot|lɑt|名詞|很多|a lot of 是「許多」。|I learned a lot from this game.|我從這局學到很多。|lots
+main|men|形容詞|主要的|最重要的那一個。|This is the main idea.|這是主要的想法。|
+make|mek|動詞|做；形成|製造出來，或讓事情發生。|Make an open four.|做出一個活四。|makes,made:過去式、過去分詞,making
+many|ˈmɛni|限定詞|許多|用在可以數的東西。|There are many puzzles.|有很多題目。|
+mark|mɑrk|名詞、動詞|記號；標記|用來指出位置的符號。|The red mark shows the answer.|紅色記號標出答案。|marks,marked,marking
+match|mætʃ|名詞|比賽；對戰|兩方正式的比賽。|The match starts now.|比賽現在開始。|matches
+matter|ˈmætɚ|動詞、名詞|重要；要緊；事情|動詞表示「有關係、重要」。no matter 是「不管」。|Order matters.|順序很重要。|matters,mattered
+may|me|助動詞|可能；可以|表示不確定，或允許。|This move may be a mistake.|這一手可能是失誤。|
+mean|min|動詞|意思是；意味著|說明一個字或一件事代表什麼。|What does this word mean?|這個字是什麼意思？|means,meant:過去式、過去分詞
+meaning|ˈminɪŋ|名詞|意思；意義|一個字或一句話所表達的內容。|This word has two meanings.|這個字有兩個意思。|meanings
+meet|mit|動詞|相遇；會合|兩個人或兩條線碰在一起。|The two lines meet here.|兩條線在這裡相會。|meets,met:過去式、過去分詞,meeting
+millisecond|ˈmɪləˌsɛkənd|名詞|毫秒|千分之一秒，縮寫是 ms。|The engine needs only a few milliseconds.|引擎只需要幾毫秒。|milliseconds
+miss|mɪs|動詞|錯過；漏看；想念|沒有看到或沒有趕上。|I missed the winning move.|我漏看了致勝的一手。|misses,missed
+missing|ˈmɪsɪŋ|形容詞|缺少的；不見的|應該要有卻沒有。|One stone is missing.|缺少一顆棋。|
+mistake|mɪˈstek|名詞|錯誤|做錯的事。make a mistake 是「犯錯」。|Everyone makes mistakes.|每個人都會犯錯。|mistakes
+more|mɔr|限定詞、副詞|更多；更|many、much 的比較級；也放在長形容詞前面表示「更」。|I need more practice.|我需要更多練習。|
+most|most|限定詞、副詞|最多；大多數；最|many、much 的最高級。|Most games end in thirty moves.|大多數棋局在三十手內結束。|
+move|muv|名詞、動詞|一手棋；移動|下棋時每下一顆就是一個 move。|It is your move.|輪到你下。|moves,moved,moving
+ms|ˈmɪləˌsɛkənd|縮寫|毫秒（millisecond 的縮寫）|千分之一秒。|The engine answered in 300 ms.|引擎在 300 毫秒內回應。|
+much|mʌtʃ|限定詞、副詞|許多；非常|用在不能數的東西。too much 是「太多」。|He does not have much time.|他時間不多。|
+must|mʌst|助動詞|必須；一定要|非做不可。|You must block now.|你現在必須擋。|
+name|nem|名詞|名字；名稱|用來稱呼人或東西的字。|What is your name?|你叫什麼名字？|names
+near|nɪr|介系詞、形容詞|在……附近；近的|距離很短。|Place it near the center.|下在靠近中央的地方。|
+need|nid|動詞、名詞|需要|沒有就不行。|You need three puzzles to go on.|你需要解三題才能繼續。|needs,needed,needing
+neither|ˈniðɚ|代名詞、限定詞|兩者都不|兩個都不是。|Neither player can win now.|現在兩個棋手都贏不了。|
+never|ˈnɛvɚ|副詞|從不；絕不|一次也沒有。|Stones never move.|棋子下了就不會移動。|
+new|nu|形容詞|新的|剛出現或以前沒有的。|Start a new game.|開始新的一局。|newer:比較級,newest:最高級
+next|nɛkst|形容詞、副詞|下一個；接著|順序緊接在後。next to 是「在……旁邊」。|The next puzzle is harder.|下一題比較難。|
+nice|naɪs|形容詞|好的；美好的|讓人覺得舒服或開心。|This is a nice shape.|這個棋形很漂亮。|
+night|naɪt|名詞|晚上；夜晚|天黑的時候。|He studies every night.|他每天晚上都讀書。|nights
+no|no|限定詞、副詞|不；沒有|表示否定，或「一個都沒有」。|There are no stones here.|這裡沒有棋子。|
+nobody|ˈnoˌbɑdi|代名詞|沒有人|一個人都沒有。|Nobody showed it how to play.|沒有人教它怎麼下。|
+noise|nɔɪz|名詞|噪音；聲音|吵的聲音。|There is too much noise here.|這裡太吵了。|noises
+not|nɑt|副詞|不；沒有|放在動詞後面，表示否定。|This is not the end.|這不是結束。|
+note|not|名詞、動詞|筆記；注意|寫下來提醒自己的短文字。|I wrote a note about this game.|我為這局寫了筆記。|notes
+notebook|ˈnotˌbʊk|名詞|筆記本|用來寫筆記的本子。|Write the word in your notebook.|把這個字寫在筆記本裡。|notebooks
+nothing|ˈnʌθɪŋ|代名詞|沒有東西；沒事|什麼都沒有。|There is nothing on the board.|棋盤上什麼都沒有。|
+now|naʊ|副詞|現在|就是這個時候。|It is my turn now.|現在輪到我。|
+number|ˈnʌmbɚ|名詞|數字；號碼|1、2、3 都是 number。|Each stone has a number.|每顆棋都有一個數字。|numbers
+of|ʌv|介系詞|……的|說明屬於誰，或是其中的一部分。|This is the end of the line.|這是線的末端。|
+off|ɔf|副詞、介系詞|關掉；離開|相反詞是 on。|The sound is off.|聲音關掉了。|
+often|ˈɔfən|副詞|常常|很多次。|I often play at night.|我常常在晚上玩。|
+ok|ˌoˈke|形容詞|好的；正確的|在資料表裡，ok 是 1 表示答對。|Your answer is ok.|你的答案沒問題。|
+old|old|形容詞|舊的；老的|存在很久了，或以前的。|The new engine beat the old one.|新的引擎擊敗了舊的。|older:比較級,oldest:最高級
+on|ɑn|介系詞、副詞|在……上面；開著|相反詞是 off。|Your stone is on the line.|你的棋在線上。|
+once|wʌns|副詞、連接詞|一次；曾經；一旦|at once 是「同時、立刻」。|Tap once to aim.|點一下來瞄準。|
+one|wʌn|數詞、代名詞|一；一個|也用來代替前面說過的東西。|This puzzle is easy, but that one is hard.|這題簡單，但那題很難。|ones
+only|ˈonli|副詞、形容詞|只有；唯一的|除此之外沒有別的。|There is only one answer.|只有一個答案。|
+open|ˈopən|形容詞、動詞|開著的；打開|棋盤上指「兩端都沒被擋住」。open three 是「活三」。|An open four almost always wins.|活四幾乎都會贏。|opens,opened
+opening|ˈopənɪŋ|名詞|開局；開口|一局棋最開始的幾手。|This opening is good for Black.|這個開局對黑棋有利。|openings
+opponent|əˈponənt|名詞|對手|和你比賽的人。|Your opponent is thinking.|你的對手正在思考。|opponents
+or|ɔr|連接詞|或者|在幾個選擇之間。|Do you play Black or White?|你要下黑棋還是白棋？|
+order|ˈɔrdɚ|名詞|順序；命令|事情先後的安排。|The order of the moves is important.|下棋的順序很重要。|orders
+other|ˈʌðɚ|限定詞、代名詞|另一個；其他的|the other 指兩個當中剩下的那一個。|White plays the other end.|白棋下在另一端。|others
+otter|ˈɑtɚ|名詞|水獺|很會游泳、愛玩的動物。遊戲裡是第 6 級對手的名字。|The otter plays in the water.|水獺在水裡玩。|otters
+out|aʊt|副詞|出去；向外|從裡面到外面。spread out 是「散開」。|Spread your stones out.|把你的棋子散開。|
+over|ˈovɚ|副詞、介系詞|結束；在……上方|The game is over 是「遊戲結束」。|The game is over.|這局結束了。|
+own|on|形容詞、動詞|自己的；擁有|放在 my、your 後面，強調「自己的」。|Build your own line.|發展你自己的線。|owns,owned
+pack|pæk|動詞|擠在一起；打包|把東西緊緊放在一起。|The stones are packed together.|棋子都擠在一起。|packs,packed,packing
+page|pedʒ|名詞|頁；頁面|書或網站的一面。|Go back to the first page.|回到第一頁。|pages
+part|pɑrt|名詞|部分；詞性|整體的一小塊。part of speech 是「詞性」。|This is the hard part.|這是困難的部分。|parts
+pass|pæs|動詞|通過；經過；放棄這一手|過關是 pass a level；不下這一手也叫 pass。|You passed the first level.|你通過了第一級。|passes,passed,passing
+patient|ˈpeʃənt|形容詞|有耐心的|願意等，不急。|Be patient and wait for a chance.|要有耐心，等待機會。|
+pause|pɔz|動詞、名詞|暫停|停一下，等等再繼續。|Pause the game for a second.|把遊戲暫停一下。|pauses,paused,pausing
+pebble|ˈpɛbəl|名詞|小石頭；鵝卵石|圓圓滑滑的小石子。遊戲裡是第 1 級對手的名字。|I found a white pebble in the water.|我在水裡找到一顆白色小石頭。|pebbles
+phone|fon|名詞|手機；電話|隨身帶著、可以上網和打電話的裝置。|I play Gomoku on my phone.|我用手機下五子棋。|phones
+pick|pɪk|動詞|挑選|和 choose 意思差不多，比較口語。|Pick a level and start.|選一個級別就開始。|picks,picked,picking
+place|ples|動詞、名詞|放置；地方|當動詞是「把東西放在某處」，下棋就用 place a stone。|Place the stone here.|把棋子放在這裡。|places,placed,placing
+plan|plæn|名詞、動詞|計畫|事先想好要怎麼做。|A good plan needs time.|好的計畫需要時間。|plans,planned,planning
+play|ple|動詞|玩；下棋；演奏|進行一場遊戲或比賽。play against 是「和……對戰」。|Do you want to play a game?|你想下一局嗎？|plays,played,playing
+player|ˈpleɚ|名詞|玩家；棋手|玩遊戲的人。|Two players take turns.|兩位玩家輪流下。|players
+please|pliz|副詞|請|禮貌地請別人做事時用。|Please try again.|請再試一次。|
+ply|plaɪ|名詞|手數（一方下一手）|棋類用語。黑棋下一手、白棋下一手，就是兩個 ply。|This game took 40 plies.|這局共 40 手。|plies
+point|pɔɪnt|名詞|點；交叉點；分數|棋盤上可以下棋的位置。|This point stops both threats.|這一點可以擋住兩個威脅。|points
+policy|ˈpɑləsi|名詞|策略；方針|引擎用來判斷「下哪裡比較好」的部分。|The policy picks the next move.|策略會挑出下一手。|policies
+position|pəˈzɪʃən|名詞|局面；位置|棋盤上所有棋子現在的樣子。|White has a strong position.|白棋的局面很好。|positions
+practice|ˈpræktɪs|名詞、動詞|練習|一次又一次地做，讓自己進步。|Practice makes you better.|練習會讓你進步。|practices,practiced,practicing
+press|prɛs|動詞|按；壓|用手指按下去。|Press and hold the word.|長按這個字。|presses,pressed,pressing
+previous|ˈpriviəs|形容詞|前一個的；先前的|順序在前面的那個。相反詞是 next。|Go back to the previous move.|回到上一手。|
+progress|ˈprɑgrɛs|名詞|進度；進步|往目標前進了多少。|Your progress is saved.|你的進度已經存好了。|
+punish|ˈpʌnɪʃ|動詞|懲罰|讓做錯的人付出代價。下棋時指「利用對手的失誤」。|A strong player punishes mistakes.|強的棋手會懲罰失誤。|punishes,punished,punishing
+purpose|ˈpɝpəs|名詞|目的|做一件事的理由。|Every move needs a purpose.|每一手都需要目的。|purposes
+put|pʊt|動詞|放|把東西擺到某處。三態同形。|Put the stone in the gap.|把棋子放進空格。|puts,putting
+puzzle|ˈpʌzəl|名詞|題目；謎題|要動腦才能解開的問題。|I solved the puzzle.|我解開了這一題。|puzzles
+question|ˈkwɛstʃən|名詞|問題|需要回答的句子。|Good question!|好問題！|questions
+random|ˈrændəm|形容詞|隨機的|沒有規則，猜不到是哪一個。|The engine started with random moves.|引擎一開始是隨機亂下。|
+rate|ret|動詞、名詞|評分；比率|給一個分數，表示好壞或強弱。|This player is rated 1500.|這位棋手的等級分是 1500。|rates,rated
+rating|ˈretɪŋ|名詞|等級分；評分|表示棋力的數字，越高越強。|My rating is going up.|我的等級分正在上升。|ratings
+reach|ritʃ|動詞|到達；達到|走到想去的地方或目標。|You reached level five.|你到達了第五級。|reaches,reached,reaching
+read|rid|動詞|閱讀；（下棋）計算|下棋時指在腦中算出後面幾手。過去式也寫成 read，但唸成 [rɛd]。|Read the chain to the end.|把這串連攻算到底。|reads,reading
+ready|ˈrɛdi|形容詞|準備好的|可以開始了。|Are you ready to play?|你準備好要玩了嗎？|
+real|ˈriəl|形容詞|真的；真實的|不是假的。|This comes from a real game.|這來自真實的對局。|
+reason|ˈrizən|名詞|原因；理由|為什麼會這樣。|What is the reason for this move?|下這一手的理由是什麼？|reasons
+red|rɛd|形容詞、名詞|紅色的；紅色|棋盤上最後一手會用紅圈標出來。|The last stone has a red mark.|最後一顆棋有紅色記號。|
+reliable|rɪˈlaɪəbəl|形容詞|可靠的|可以相信，不會讓你失望。|This is a reliable block.|這是可靠的擋法。|
+reload|riˈlod|動詞|重新載入|再載入一次。re- 是「再一次」的意思。|Reload the page.|重新載入這一頁。|reloads,reloaded,reloading
+replay|riˈple|動詞、名詞|重播；重看|再看一次下過的棋。|You can replay every game.|你可以重看每一局。|replays,replayed,replaying
+reply|rɪˈplaɪ|名詞、動詞|回覆；應手|對手下棋後你的回應。|A four forces a reply.|四會逼對手回應。|replies,replied,replying
+request|rɪˈkwɛst|名詞、動詞|要求；請求|禮貌或正式地要某樣東西。|I have one request.|我有一個請求。|requests,requested
+reserve|rɪˈzɝv|名詞、動詞|保留；儲備|keep in reserve 是「先留著以後用」。|Keep your fours in reserve.|把你的四先留著。|reserves,reserved
+resign|rɪˈzaɪn|動詞|認輸；辭職|承認輸了，提早結束棋局。|He resigned after thirty moves.|他在三十手後認輸。|resigns,resigned,resigning
+result|rɪˈzʌlt|名詞|結果|最後發生的事。|The result was a draw.|結果是平手。|results
+review|rɪˈvju|動詞、名詞|覆盤；複習|下完後再看一遍，找出好棋和失誤。|Review the game to find your mistakes.|覆盤來找出你的失誤。|reviews,reviewed,reviewing
+right|raɪt|形容詞、副詞、名詞|右邊；正確的；正好|可以指方向「右」，也可以指「對的」。|The right end is open.|右端是空的。|
+rise|raɪz|動詞|上升|往上走。|Your rating rises when you win.|贏的時候你的等級分會上升。|rises,rose:過去式,risen:過去分詞,rising
+rival|ˈraɪvəl|名詞|勁敵；競爭對手|和你實力相近、一直想贏過你的人。|My rival studies my games.|我的勁敵會研究我的棋。|rivals
+room|rum|名詞|空間；房間|不加 a 時常指「空間」。|There is room on both sides.|兩邊都有空間。|rooms
+round|raʊnd|名詞|回合；一輪|重複進行的其中一次。|We played three rounds.|我們玩了三輪。|rounds
+row|ro|名詞|橫排；一列|棋盤或表格上由左到右的一排。in a row 是「連成一排」。|The row is blocked on the left.|這一橫排的左邊被擋住了。|rows
+rule|rul|名詞|規則|大家都要遵守的約定。|The rules are easy to learn.|規則很容易學。|rules
+run|rʌn|動詞、名詞|跑；延伸；一連串|線往某個方向延伸也叫 run。|The line runs across the board.|這條線橫越棋盤。|runs,ran:過去式,running
+safari|səˈfɑri|專有名詞|Safari（蘋果的瀏覽器）|蘋果手機和電腦內建的瀏覽器。原意是到野外看動物的旅行。|Open this page in Safari.|用 Safari 打開這一頁。|
+same|sem|形容詞、代名詞|相同的|沒有差別。前面常加 the。|Two stones share the same line.|兩顆棋在同一條線上。|
+save|sev|動詞|儲存；拯救|把資料存起來，之後還能打開。|The game saves every move.|遊戲會儲存每一手。|saves,saved,saving
+say|se|動詞|說|用話表達。|She said yes.|她說好。|says,said:過去式、過去分詞,saying
+school|skul|名詞|學校|學生上課的地方。|We play chess at school.|我們在學校下西洋棋。|schools
+score|skɔr|名詞、動詞|比分；得分|比賽雙方的分數。|The score is two to one.|比分是二比一。|scores,scored,scoring
+second|ˈsɛkənd|名詞、形容詞|秒；第二的|時間單位，一分鐘有 60 秒；也指順序第二。|It thinks for four seconds.|它會思考四秒。|seconds
+see|si|動詞|看見；明白|用眼睛看到，或理解。|Do you see the threat?|你看到威脅了嗎？|sees,saw:過去式,seen:過去分詞,seeing
+self|sɛlf|名詞|自己；自我|its old self 是「以前的自己」。|She beat her old self.|她贏過了以前的自己。|selves
+selfplay|ˌsɛlfˈple|名詞|自我對弈|程式自己跟自己下棋來學習。一般寫成 self-play。|The engine learns by selfplay.|引擎靠自我對弈來學習。|
+serious|ˈsɪriəs|形容詞|嚴重的；認真的|影響很大，不是小事。|That was a serious mistake.|那是嚴重的失誤。|
+set|sɛt|動詞、名詞|設定；擺好|set up 是「準備好、擺好」。三態同形。|Set up the board.|把棋盤擺好。|sets
+setting|ˈsɛtɪŋ|名詞|設定|可以依自己喜好調整的項目。|You can change this in the settings.|你可以在設定裡更改。|settings
+several|ˈsɛvrəl|限定詞|好幾個|比兩個多，但不是非常多。|This stone works in several directions.|這顆棋在好幾個方向都有作用。|
+shape|ʃep|名詞|形狀；棋形|棋子排列出來的樣子。好的棋形比較容易進攻。|Your stones have a good shape.|你的棋形很好。|shapes
+share|ʃɛr|動詞|共用；分享|一起使用同一個東西。|These stones share one line.|這些棋子共用一條線。|shares,shared,sharing
+she|ʃi|代名詞|她|指一個女生，當主詞用。|She likes to play White.|她喜歡下白棋。|her:受詞；她的
+short|ʃɔrt|形容詞|短的|長度或時間不多。相反詞是 long。|This is a short lesson.|這是一堂短短的課。|shorter:比較級,shortest:最高級
+show|ʃo|動詞|顯示；給……看|讓別人看到。|Show me the answer.|給我看答案。|shows,showed,shown:過去分詞,showing
+side|saɪd|名詞|邊；一方|東西的左右兩邊，或比賽的其中一方。|White blocks one side.|白棋擋住一邊。|sides
+sim|sɪm|縮寫|模擬（simulation 的縮寫）|引擎在腦中試下一次，就是一個 sim。|Dragon runs many sims each move.|巨龍每一手都做很多次模擬。|sims
+similar|ˈsɪməlɚ|形容詞|相似的|很像但不完全一樣。|These two moves are similar.|這兩手很相似。|
+simulation|ˌsɪmjəˈleʃən|名詞|模擬|不是真的做，而是先試算看看會怎樣。|Each simulation tests one idea.|每次模擬測試一個想法。|simulations
+single|ˈsɪŋgəl|形容詞|單一的|只有一個。|A single stone can win the game.|一顆棋就能贏下棋局。|
+sit|sɪt|動詞|坐；位於|東西在某個位置也可以用 sit。|The best point sits in the center.|最好的點在中央。|sits,sat:過去式、過去分詞,sitting
+six|sɪks|數詞|六|5 的下一個數字。|Six stones in a row also win.|六顆連成一排也算贏。|
+skill|skɪl|名詞|技巧；能力|練習後學會的本事。|Defense is an important skill.|防守是很重要的技巧。|skills
+skip|skɪp|動詞|跳過|不做這個，直接到下一個。|You can skip this step.|你可以跳過這一步。|skips,skipped,skipping
+slip|slɪp|動詞|滑掉；失誤|slip away 是「慢慢溜走」。|The game slipped away.|這局棋就這樣溜走了。|slips,slipped,slipping
+slow|slo|形容詞|慢的；緩的|下棋時指沒有威脅、對手可以不理的棋。|That move is too slow.|那一手太慢了。|slower:比較級
+small|smɔl|形容詞|小的|尺寸或程度不大。|He made a small mistake.|他犯了一個小失誤。|smaller:比較級
+so|so|連接詞、副詞|所以；如此|後面接結果。so that 是「為了讓」。|The end is open, so White wins.|那一端是空的，所以白棋贏了。|
+solution|səˈluʃən|名詞|解答；解決方法|動詞 solve 的名詞。|The solution takes four moves.|解答需要四手。|solutions
+solve|sɑlv|動詞|解開；解決|找出問題的答案。|Solve three puzzles.|解三題。|solves,solved,solving
+solver|ˈsɑlvɚ|名詞|解題程式|能算出題目答案的程式。|The solver checks every puzzle.|解題程式會檢查每一題。|solvers
+some|sʌm|限定詞、代名詞|一些|不確定的數量。|Some puzzles are easy.|有些題目很簡單。|
+soon|sun|副詞|很快；不久|as soon as 是「一……就」。|You will win soon.|你很快就會贏。|sooner:比較級
+sound|saʊnd|名詞、動詞|聲音；聽起來|耳朵聽到的東西。|Turn the sound on.|把聲音打開。|sounds,sounded
+space|spes|名詞|空間；空位|還沒有放東西的地方。|A three needs space on both sides.|三的兩邊都需要空間。|spaces
+sparrow|ˈspæro|名詞|麻雀|常見的小型鳥。遊戲裡是第 3 級對手的名字。|A sparrow sits in the tree.|一隻麻雀停在樹上。|sparrows
+speech|spitʃ|名詞|說話；演講|part of speech 是「詞性」。|Her speech was short.|她的演講很短。|
+spread|sprɛd|動詞|散開；展開|往外分開，不擠在一起。三態同形。|Spread out your stones.|把你的棋子散開。|spreads,spreading
+sqlite|ˌɛsˌkjuˈlaɪt|專有名詞|SQLite（一種資料庫）|很小、很常見的資料庫軟體，手機裡的許多 App 都用它。|The game keeps its data in SQLite.|這個遊戲把資料存在 SQLite 裡。|
+stand|stænd|動詞|站；位於|用腳站著，或停在某個位置。|Stand here, please.|請站在這裡。|stands,stood:過去式、過去分詞,standing
+start|stɑrt|動詞、名詞|開始|和 begin 意思相同。|Start with the first lesson.|從第一課開始。|starts,started,starting
+step|stɛp|名詞|步驟；一步|完成一件事的其中一小段。|Learn one step at a time.|一次學一個步驟。|steps
+still|stɪl|副詞、形容詞|仍然；不動的|到現在還沒改變。|You can still win.|你還是可以贏。|
+stone|ston|名詞|棋子；石頭|圍棋和五子棋的棋子叫 stone。|Black places the first stone.|黑棋下第一顆棋。|stones
+stop|stɑp|動詞|阻止；停止|讓事情不再繼續。|Stop the three before it becomes a four.|在三變成四之前擋住它。|stops,stopped,stopping
+store|stɔr|動詞、名詞|儲存；商店|把東西收好放著。|Your words are stored here.|你的單字存在這裡。|stores,stored,storing
+strength|strɛŋkθ|名詞|力量；實力|形容詞 strong 的名詞。|Dragon plays at full strength.|巨龍用全力下棋。|strengths
+strong|strɔŋ|形容詞|強的；有力的|實力好或效果大。|This is a strong move.|這是很有力的一手。|stronger:比較級,strongest:最高級
+study|ˈstʌdi|動詞、名詞|研究；學習|花時間仔細看和想，好讓自己學會。|Rival studies your games.|勁敵會研究你的棋。|studies,studied,studying
+such|sʌtʃ|限定詞|這樣的；如此的|指前面說過的那一種。|There is no such move.|沒有這樣的一手。|
+support|səˈpɔrt|動詞、名詞|支援；支持|幫助另一個，讓它更有力。|These stones support each other.|這些棋子互相支援。|supports,supported,supporting
+table|ˈtebəl|名詞|表格；桌子|資料庫裡把資料排成行和列的地方，也指桌子。|Open the table to see your games.|打開表格看你的對局。|tables
+take|tek|動詞|拿；占；花（時間）|用法很多：take a point 是「占住一點」，take turns 是「輪流」。|It takes a few seconds.|需要幾秒鐘。|takes,took:過去式,taken:過去分詞；已被占用的,taking
+tap|tæp|動詞、名詞|輕點|用手指很快地碰一下螢幕。|Tap the word to read it again.|點這個字再看一次。|taps,tapped,tapping
+teach|titʃ|動詞|教|幫別人學會。|The game teaches you step by step.|這個遊戲一步一步教你。|teaches,taught:過去式、過去分詞,teaching
+temperature|ˈtɛmprətʃɚ|名詞|溫度；（引擎的）隨機程度|平常指冷熱。在引擎裡，數字越高，下法越隨機。|A high temperature makes the engine play more random moves.|溫度越高，引擎就會下出越多隨機的棋。|
+ten|tɛn|數詞|十|遊戲一共有十級。|There are ten levels.|一共有十級。|
+test|tɛst|動詞、名詞|測試；考試|試試看是不是對的。|Test your plan first.|先測試你的計畫。|tests,tested,testing
+than|ðæn|連接詞、介系詞|比|放在比較級後面，說明和誰比。|Dragon is stronger than Tiger.|巨龍比老虎強。|
+that|ðæt|代名詞、連接詞|那個；（引出子句）|指比較遠或剛提到的東西。|That is the best move.|那是最好的一手。|those:複數：那些
+the|ðə|冠詞|這個；那個（特定的）|指說話的雙方都知道的那一個。|The board is empty.|棋盤是空的。|
+then|ðɛn|副詞|然後；接著|說明下一步。|Block the four, then attack.|先擋住四，然後進攻。|
+there|ðɛr|副詞|那裡；（there is）有|there is、there are 表示「有」。|There is an open three there.|那裡有一個活三。|
+they|ðe|代名詞|他們；它們|指兩個以上的人或東西，當主詞用。|They play every night.|他們每天晚上都下棋。|them:受詞,their:他們的
+think|θɪŋk|動詞|思考；認為|用腦袋想。|Think before you place a stone.|下棋之前先想一想。|thinks,thought:過去式、過去分詞,thinking
+third|θɝd|數詞、形容詞|第三的|順序在第二之後。|Solve the third puzzle.|解開第三題。|
+thirty|ˈθɝti|數詞|三十|3 乘 10。|The game took thirty moves.|這局下了三十手。|
+this|ðɪs|代名詞、限定詞|這個|指離自己近的東西。|This is your move.|這是你的一手。|these:複數：這些
+threat|θrɛt|名詞|威脅|不處理的話，下一步就會造成危險的棋。|An open three is a threat.|活三是一種威脅。|threats
+three|θri|數詞|三|遊戲裡指三顆連在一起，還沒被擋住就是「活三」。|White has an open three.|白棋有一個活三。|threes
+through|θru|介系詞、副詞|穿過；通過|從一邊進去、另一邊出來。|You need two threats to get through.|你需要兩個威脅才能突破。|
+tiger|ˈtaɪgɚ|名詞|老虎|有條紋的大型貓科動物。遊戲裡是第 9 級對手的名字。|The tiger waits, then attacks.|老虎先等待，再進攻。|tigers
+time|taɪm|名詞|時間；次數|in time 是「及時」，at a time 是「一次」。|I solved it three times.|我解了三次。|times
+title|ˈtaɪtəl|名詞|標題|書、文章或課程的名稱。|The title of this lesson is short.|這一課的標題很短。|titles
+to|tu|介系詞|到；往；（接動詞）去做|說明方向，或放在原形動詞前面。|I want to win.|我想要贏。|
+today|təˈde|副詞、名詞|今天|就是這一天。|I learned ten words today.|我今天學了十個字。|
+together|təˈgɛðɚ|副詞|一起；共同|兩個以上在同一時間或地方。|The two lines work together.|這兩條線互相配合。|
+tomorrow|təˈmɔro|副詞、名詞|明天|今天的下一天。|Let us play again tomorrow.|我們明天再下一局。|
+too|tu|副詞|太；也|放在形容詞前是「太過」，放在句尾是「也」。|It is too late now.|現在太遲了。|
+touch|tʌtʃ|動詞、名詞|碰觸；觸控|用手碰到。|Each stone touches two lines.|每顆棋都碰到兩條線。|touches,touched,touching
+train|tren|動詞、名詞|訓練；火車|反覆練習讓能力變好；當名詞也指火車。|The engine trains every night.|引擎每天晚上都在訓練。|trains,trained
+training|ˈtrenɪŋ|名詞|訓練|為了變強而做的練習。|Good training takes time.|好的訓練需要時間。|
+translation|trænzˈleʃən|名詞|翻譯|把一種語言換成另一種語言。|Read the translation of the example.|看例句的翻譯。|translations
+tree|tri|名詞|樹|有樹幹和葉子的高大植物。|The bird is in the tree.|鳥在樹上。|trees
+try|traɪ|動詞、名詞|嘗試|試試看能不能做到。|Try to block both sides.|試著擋住兩邊。|tries,tried,trying
+turn|tɝn|名詞、動詞|輪到的一回合；轉變|輪到你時就是 your turn。turn into 是「變成」。|It is your turn.|輪到你了。|turns,turned,turning
+twice|twaɪs|副詞|兩次|two times 的意思。|Tap twice to place a stone.|點兩下來下棋。|
+two|tu|數詞|二|1 的下一個數字。|You need two threats at once.|你需要同時有兩個威脅。|
+undo|ʌnˈdu|動詞、名詞|復原；悔棋|把剛剛做的事取消。|You can undo your last move.|你可以收回上一手。|undos:資料表用的複數,undid:過去式,undone:過去分詞
+unknown|ʌnˈnon|形容詞|未知的|不知道是什麼。un- 是「不」的意思。|The answer is still unknown.|答案還不知道。|
+unless|ənˈlɛs|連接詞|除非|如果不是這樣的話。|Block it, unless you can win first.|擋住它，除非你能先贏。|
+unlock|ʌnˈlɑk|動詞|解鎖；打開|把鎖住的東西打開。|Win to unlock the next level.|獲勝就能解鎖下一級。|unlocks,unlocked,unlocking
+until|ənˈtɪl|連接詞、介系詞|直到……為止|一直持續到某個時間點。|Keep attacking until you win.|一直進攻，直到你贏為止。|
+up|ʌp|副詞、介系詞|向上|往高的地方。move up 是「升級」。|Win this game to move up.|贏了這局就能升級。|
+use|juz|動詞、名詞|使用|拿來做某件事。當名詞時唸成 [jus]。|Use a hint if you need help.|需要幫忙時就用提示。|uses,used,using
+value|ˈvælju|動詞、名詞|重視；價值|當動詞是「覺得重要」，當名詞是「價值、數值」。|This move has great value.|這一手很有價值。|values,valued
+vcf|ˌviˌsiˈɛf|縮寫|連續衝四取勝（Victory by Continuous Fours）|五子棋術語：每一手都是四，讓對手只能一直擋，直到你贏。|The engine found a VCF in four moves.|引擎找到四手的連續衝四取勝。|
+very|ˈvɛri|副詞|非常|放在形容詞或副詞前，加強程度。|This level is very hard.|這一級非常難。|
+victory|ˈvɪktəri|名詞|勝利|比 win 更正式的說法。|It was a great victory.|那是很棒的勝利。|victories
+vocabulary|voˈkæbjəˌlɛri|名詞|字彙；單字量|一個人會的所有單字。|This game helps your vocabulary.|這個遊戲能幫助你增加字彙。|
+wait|wet|動詞|等待|停下來等某人或某事。|Wait for your turn.|等輪到你。|waits,waited,waiting
+want|wɑnt|動詞|想要|希望得到或做到。|I want to play again.|我想再玩一次。|wants,wanted
+wasm|ˈwɑzəm|縮寫|WebAssembly 的縮寫|一種讓程式在瀏覽器裡跑得很快的格式。|The wasm file is the game's engine.|這個 wasm 檔就是遊戲的引擎。|webassembly
+watch|wɑtʃ|動詞、名詞|觀看；手錶|注意看一段時間。|Watch the engine play.|看引擎下棋。|watches,watched,watching
+water|ˈwɔtɚ|名詞|水|可以喝的透明液體。|I need some water.|我需要一些水。|
+way|we|名詞|方法；路|做事的方式，或走的路。|There is a better way to win.|有更好的取勝方法。|ways
+we|wi|代名詞|我們|包含自己在內的一群人，當主詞用。|We learn from each other.|我們互相學習。|us:受詞,our:我們的
+weight|wet|名詞|權重；重量|平常指「重量」；在引擎裡是學習時調整的數字。|The engine keeps its skill in its weights.|引擎把本事存在權重裡。|weights
+well|wɛl|副詞|好；順利地|good 的副詞。as well as 是「和……一樣好」。|You played well.|你下得很好。|
+what|wʌt|代名詞|什麼|用來問事物。|What is the best move here?|這裡最好的一手是什麼？|
+when|wɛn|連接詞、副詞|當……時；什麼時候|說明時間。|Block when you see a four.|看到四的時候就擋。|
+whenever|wɛnˈɛvɚ|連接詞|每當；無論何時|每一次發生的時候。|Whenever he attacks, I defend.|每當他進攻，我就防守。|
+where|wɛr|副詞、連接詞|哪裡；在……的地方|用來問或說明地點。|Where is the open end?|空的那一端在哪裡？|
+which|wɪtʃ|代名詞、限定詞|哪一個；那一個|從幾個當中選。|Which point is best?|哪一點最好？|
+white|waɪt|形容詞、名詞|白色的；白棋|大寫的 White 在遊戲裡指拿白棋的一方。|White plays second.|白棋後下。|
+who|hu|代名詞|誰；……的人|用來問人。|Who plays first?|誰先下？|
+whole|hol|形容詞|整個的|全部，沒有少掉一部分。|Look at the whole board.|看整個棋盤。|
+will|wɪl|助動詞|將會|說未來的事。|You will win next turn.|你下一手就會贏。|would:過去式；會
+win|wɪn|動詞、名詞|贏；勝利|在比賽中打敗對手。相反詞是 lose。|I want to win this game.|我想贏這一局。|wins,won:過去式、過去分詞
+winner|ˈwɪnɚ|名詞|贏家|贏得比賽的人。|The winner made five in a row.|贏家連成了五顆。|winners
+winning|ˈwɪnɪŋ|形容詞、名詞|致勝的；獲勝|winning move 是「致勝的一手」。|Find the winning move.|找出致勝的一手。|
+with|wɪð|介系詞|和；用；帶有|說明一起、工具或具有的東西。|Block the line with one stone.|用一顆棋擋住這條線。|
+without|wɪˈθaʊt|介系詞|沒有；不用|with 的相反。|Try to win without a hint.|試著不用提示就贏。|
+wolf|wʊlf|名詞|狼|成群生活的野生動物，像大型的狗。遊戲裡是第 8 級對手的名字。|The wolf waits for a mistake.|狼在等待失誤。|wolves:複數
+word|wɝd|名詞|單字；字|語言裡有意思的一個單位。|Press any word to look it up.|按任何一個字來查它。|words
+work|wɝk|動詞、名詞|工作；有效|計畫或東西「有用」也叫 work。|This plan works well.|這個計畫很有效。|works,worked,working
+worth|wɝθ|形容詞|值得；有……的價值|後面接價值或動詞 ing。|This point is worth a look.|這一點值得看一看。|
+write|raɪt|動詞|寫|用筆或鍵盤把字記下來。|Write your name here.|在這裡寫你的名字。|writes,wrote:過去式,written:過去分詞,writing
+yes|jɛs|副詞|是；對|表示同意或肯定。|Yes, that is right.|是的，沒錯。|
+yet|jɛt|副詞|還（沒）；已經|用在否定句是「還沒」。|The game is not over yet.|棋局還沒結束。|
+you|ju|代名詞|你；你們|指聽你說話的人。|You are very good at this.|你很擅長這個。|your:你的,yours:你的（東西）

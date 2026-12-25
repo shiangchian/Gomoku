@@ -95,6 +95,13 @@ int main(int argc, char **argv) {
         db_close(db);
         return 0;
     }
+    if (!strcmp(what, "words")) {
+        DB *db = db_open(argc > 2 ? argv[2] : "docs/brain.db");
+        int n = words_load(db, argc > 3 ? argv[3] : "src/words.txt");
+        printf("%d words\n", n);
+        db_close(db);
+        return n == 0;
+    }
     if (!strcmp(what, "check")) {
         DB *db = db_open(argc > 2 ? argv[2] : "docs/brain.db");
         int bad = course_check(db);

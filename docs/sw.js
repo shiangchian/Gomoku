@@ -1,7 +1,7 @@
-const VERSION = "1";
+const VERSION = "2";
 const CACHE = "gomoku-" + VERSION;
 const HEAVY = ["gomoku.wasm?v=" + VERSION, "brain.db?v=" + VERSION, "gabarito.woff2"];
-const LIGHT = ["./", "style.css", "app.js", "worker.js", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
+const LIGHT = ["./", "style.css", "app.js", "zh.js", "lookup.js", "worker.js", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
 
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll([...LIGHT, ...HEAVY])).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(
