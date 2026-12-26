@@ -1,6 +1,6 @@
 "use strict";
 
-const VERSION = "3";
+const VERSION = "4";
 const N = 15, BLACK = 1, WHITE = 2, DRAW = 3, RIVAL = 11;
 const $ = (s, el = document) => el.querySelector(s);
 const view = $("#view");
@@ -250,7 +250,8 @@ async function climb(v, pick) {
   view.innerHTML = `<div class="climb"><section class="intro"><div class="switch" role="group" aria-label="${T`Language`}"><button data-lang="zh" lang="zh-Hant" aria-pressed="${lang === "zh"}">中文版</button><button data-lang="en" lang="zh-Hant" aria-pressed="${lang === "en"}">英文學習版</button></div>
     <h1>${T`Gomoku`}</h1>
     <p class="measure">${finished ? T`You have beaten all ten levels. Dragon is always ready for another game.` : T`Five in a row wins. You are on level ${now.id} of 10, against ${tr(now.name)}.`}</p>
-    <div class="row"><a class="button main" href="${s.unfinished ? `#game/${s.unfinished}` : finished ? "#match/10" : step.to}">${s.unfinished ? T`Continue your game` : finished ? T`Play Dragon` : step.text}</a></div>
+    <div class="row">${s.unfinished ? `<a class="button main" href="#game/${s.unfinished}">${T`Continue your game`}</a>` : ""}<button class="${s.unfinished ? "" : "main"}" data-now="${s.next}">${T`Play now`}</button><a class="button" href="#pick">${T`Pick an opponent`}</a><a class="button" href="${finished ? "#match/10" : step.to}">${finished ? T`Play Dragon` : step.text}</a></div>
+    <p class="measure soft">${T`Play now skips the lessons. Your opponent is ${tr(s.levels[s.next - 1].name)}.`}</p>
     ${lang === "en" ? '<p class="measure soft">Press and hold any word to see what it means.<br><span lang="zh-Hant">長按任何英文單字，就會出現中文解釋和例句。</span></p>' : ""}</section>
     <div class="stack"><ol class="ladder" reversed></ol><section class="sheet" id="rival"></section></div></div>`;
   $(".switch").addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b && b.dataset.lang !== lang) useLanguage(b.dataset.lang); });
@@ -397,6 +398,13 @@ async function puzzle(v, id) {
   restart();
 }
 
+async function pick(v) {
+  const s = await api("state");
+  if (!alive(v)) return;
+  view.innerHTML = `<div class="stack"><section class="intro"><h1>${T`Pick an opponent`}</h1><p class="measure">${T`No lessons and no puzzles. These games do not change your level.`}</p><div class="row"><a class="button" href="#climb">${T`Back to the climb`}</a></div></section>
+    <section class="sheet"><ul class="steps">${s.levels.map(l => `<li class="step"><div><h3>${l.id}. ${tr(l.name)}</h3><p>${T`Rated ${l.elo}`}</p></div><button class="${l.id === s.next ? "main" : ""}" data-now="${l.id}">${T`Play`}</button></li>`).join("")}</ul></section></div>`;
+}
+
 async function matchUp(v, level) {
   const s = await api("state");
   if (!alive(v)) return;
@@ -428,8 +436,9 @@ async function game(v, id) {
     say.className = "say" + (g.winner ? g.winner === g.human ? " good" : g.winner === DRAW ? "" : " bad" : "");
     if (g.winner) {
       const helped = g.hints || g.undos, last = g.level >= 10;
-      say.textContent = g.winner === DRAW ? T`The board is full. It is a draw.` : g.winner === g.human ? g.level === RIVAL ? T`You won. Rival can study this game now.` : helped ? T`You won with help. Win once without hints or take-backs to move up.` : last ? T`You beat Dragon. There is nobody above you here.` : T`You won. Level ${g.level + 1} is open.` : g.reason === "resigned" ? T`You resigned.` : T`${foe} made five.`;
-      nav.innerHTML = `${g.winner === g.human && !helped && g.level < 10 ? `<a class="button main" href="#climb/${g.level + 1}">${T`Go to level ${g.level + 1}`}</a>` : g.level === RIVAL ? `<a class="button main" href="#study">${T`Let Rival study`}</a>` : ""}<a class="button" href="#match/${g.level}">${T`Play again`}</a><a class="button" href="#review/${g.id}">${T`Review the game`}</a>`;
+      say.textContent = g.winner === DRAW ? T`The board is full. It is a draw.` : g.winner === g.human ? g.level === RIVAL ? T`You won. Rival can study this game now.` : g.free && !last ? T`You won.` : helped && !g.free ? T`You won with help. Win once without hints or take-backs to move up.` : last ? T`You beat Dragon. There is nobody above you here.` : T`You won. Level ${g.level + 1} is open.` : g.reason === "resigned" ? T`You resigned.` : T`${foe} made five.`;
+      const up = g.winner === g.human && g.level < 10;
+      nav.innerHTML = g.free ? `${up ? `<button class="main" data-now="${g.level + 1}">${T`Next: ${tr(s.levels[g.level].name)}`}</button>` : ""}<button class="${up ? "" : "main"}" data-now="${g.level}">${T`Play again`}</button><a class="button" href="#review/${g.id}">${T`Review the game`}</a>` : `${g.winner === g.human && !helped && g.level < 10 ? `<a class="button main" href="#climb/${g.level + 1}">${T`Go to level ${g.level + 1}`}</a>` : g.level === RIVAL ? `<a class="button main" href="#study">${T`Let Rival study`}</a>` : ""}<a class="button" href="#match/${g.level}">${T`Play again`}</a><a class="button" href="#review/${g.id}">${T`Review the game`}</a>`;
     } else {
       say.textContent = tip >= 0 ? T`Try ${nameOf(tip)}.` : mine ? g.moves.length ? T`Your move.` : T`Your move. The center is a good start.` : T`${foe} is thinking.`;
       nav.innerHTML = quitting ? `<button data-do="yes">${T`Resign this game`}</button><button data-do="no">${T`Keep playing`}</button>` : `<button data-do="hint" ${mine ? "" : "disabled"}>${T`Hint`}</button><button data-do="undo" ${mine && g.moves.length > 1 ? "" : "disabled"}>${T`Take back`}</button><button data-do="quit" ${mine ? "" : "disabled"}>${T`Resign`}</button>`;
@@ -678,7 +687,7 @@ async function useLanguage(to) {
   await route();
 }
 
-const pages = { climb, lesson, puzzles, puzzle, match: matchUp, game, review, games, engine, watch, study, data, table, words };
+const pages = { climb, pick, lesson, puzzles, puzzle, match: matchUp, game, review, games, engine, watch, study, data, table, words };
 const tabs = { games: "games", review: "games", engine: "engine", watch: "engine", data: "data", table: "data", words: "words" };
 
 async function route() {
@@ -700,6 +709,12 @@ document.addEventListener("touchmove", e => {
   const area = e.target.closest(".flow, #card");
   if (!area || area.scrollHeight <= area.clientHeight) e.preventDefault();
 }, { passive: false });
+view.addEventListener("click", async e => {
+  const b = e.target.closest("[data-now]");
+  if (!b || b.disabled) return;
+  b.disabled = true;
+  try { const g = await api("new_game", { level: b.dataset.now, color: BLACK, free: 1 }); location.hash = `#game/${g.id}`; } catch (err) { toast(err.message); b.disabled = false; }
+});
 window.addEventListener("hashchange", () => { scrollTo(0, 0); route(); });
 $(".loading").textContent = T`Setting up the board`;
 drawNav();

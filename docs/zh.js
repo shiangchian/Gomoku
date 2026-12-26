@@ -4,6 +4,13 @@ window.GOMOKU_ZH = {
     "short step": "{0} 個小步驟", "new game": "{0} 局新棋", "more puzzle": "{0} 題"
   },
   text: {
+    "free": "直接玩",
+    "You won.": "你贏了！",
+    "Next: {0}": "下一個：{0}",
+    "No lessons and no puzzles. These games do not change your level.": "不用上課，也不用解題。這裡的輸贏不影響闖關進度。",
+    "Play now skips the lessons. Your opponent is {0}.": "「直接開始玩」不用上課，對手是{0}。",
+    "Pick an opponent": "選對手",
+    "Play now": "直接開始玩",
     "Gomoku": "五子棋",
     "Main": "主選單",
     "Language": "語言",

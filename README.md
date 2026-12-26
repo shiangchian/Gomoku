@@ -6,6 +6,10 @@ Learn five in a row one level at a time, against an engine that taught itself to
 
 ![The Chinese edition, a word card, a match and a game review](screens.png)
 
+## Play now
+
+**Play now** on the first screen starts a game right away: no lessons, no puzzles. Win and the next opponent is one tap away, or use **Pick an opponent** to face any of the ten, up to Dragon. These games are saved and can be reviewed, but they do not change your level on the climb.
+
 ## The climb
 
 There are ten levels. Each one has three steps:

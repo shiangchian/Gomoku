@@ -120,10 +120,10 @@ void api_init(DB *d, int t) {
     dirty = 0;
 }
 
-typedef struct { long id; int level, human, winner, hints, undos; char reason[24]; Board b; } Game;
+typedef struct { long id; int level, human, winner, hints, undos, free; char reason[24]; Board b; } Game;
 
 static int load_game(long id, Game *g) {
-    Stmt *s = db_prepare(db, "SELECT level, human, winner, hints, undos, coalesce(reason, '') FROM games WHERE id = ?");
+    Stmt *s = db_prepare(db, "SELECT level, human, winner, hints, undos, coalesce(reason, ''), free FROM games WHERE id = ?");
     bind_int(s, 1, id);
     int ok = db_step(s);
     if (ok) {
@@ -134,6 +134,7 @@ static int load_game(long id, Game *g) {
         g->hints = (int)col_int(s, 3);
         g->undos = (int)col_int(s, 4);
         snprintf(g->reason, sizeof g->reason, "%s", col_text(s, 5));
+        g->free = (int)col_int(s, 6);
     }
     db_finish(s);
     if (!ok) return 0;
@@ -163,7 +164,7 @@ static void put_line(const Board *b) {
 }
 
 static void put_game(const Game *g) {
-    put("{\"id\":%ld,\"level\":%d,\"human\":%d,\"winner\":%d,\"reason\":\"%s\",\"turn\":%d,\"hints\":%d,\"undos\":%d,\"line\":", g->id, g->level, g->human, g->winner, g->reason, g->b.turn, g->hints, g->undos);
+    put("{\"id\":%ld,\"level\":%d,\"human\":%d,\"winner\":%d,\"reason\":\"%s\",\"turn\":%d,\"hints\":%d,\"undos\":%d,\"free\":%d,\"line\":", g->id, g->level, g->human, g->winner, g->reason, g->b.turn, g->hints, g->undos, g->free);
     put_line(&g->b);
     put(",\"moves\":[");
     for (int i = 0; i < g->b.ply; i++) put("%s%d", i ? "," : "", g->b.moves[i]);
@@ -180,7 +181,7 @@ static void finish_game(Game *g, int winner, const char *reason) {
     db_step(s);
     db_finish(s);
     dirty = 1;
-    if (g->level > LAST_LEVEL) return;
+    if (g->level > LAST_LEVEL || g->free) return;
     if (winner == DRAW) run("UPDATE progress SET draws = draws + 1 WHERE level = ?", 1, (long)g->level);
     else if (winner != g->human) run("UPDATE progress SET losses = losses + 1 WHERE level = ?", 1, (long)g->level);
     else {
@@ -233,8 +234,9 @@ static void state(void) {
         ask("SELECT count(*) FROM games WHERE level = 11 AND winner = human", 0),
         ask("SELECT count(*) FROM games WHERE level = 11 AND winner = 3 - human", 0),
         ask("SELECT count(*) FROM games WHERE level = 11 AND ended_at IS NOT NULL AND learned = 0", 0));
-    put(",\"current\":%ld,\"unfinished\":%ld}",
-        ask("SELECT coalesce(min(level), 10) FROM progress WHERE passed_at IS NULL", 0),
+    long current = ask("SELECT coalesce(min(level), 10) FROM progress WHERE passed_at IS NULL", 0);
+    put(",\"current\":%ld,\"next\":%ld,\"unfinished\":%ld}", current,
+        ask("SELECT coalesce((SELECT min(level + (winner = human), 10) FROM games WHERE free = 1 AND ended_at IS NOT NULL ORDER BY id DESC LIMIT 1), ?)", 1, current),
         ask("SELECT coalesce(max(id), 0) FROM games WHERE ended_at IS NULL AND id = (SELECT max(id) FROM games)", 0));
 }
 
@@ -335,13 +337,13 @@ static void puzzle_move(void) {
 }
 
 static void new_game(void) {
-    int level = (int)num("level", 1), human = (int)num("color", BLACK);
+    int level = (int)num("level", 1), human = (int)num("color", BLACK), direct = num("free", 0) == 1 && level <= LAST_LEVEL;
     if (level < 1 || level > RIVAL || (human != BLACK && human != WHITE)) { fail("Pick a level first."); return; }
-    if (!unlocked(level)) { fail("Beat the level below to unlock this one."); return; }
-    if (level <= LAST_LEVEL && !ask("SELECT lesson FROM progress WHERE level = ?", 1, (long)level)) { fail("Finish the lesson first."); return; }
-    if (level <= LAST_LEVEL && ask("SELECT count(DISTINCT puzzle) FROM attempts WHERE level = ? AND ok = 1", 1, (long)level) < NEED_PUZZLES) { fail("Solve three puzzles first."); return; }
+    if (!direct && !unlocked(level)) { fail("Beat the level below to unlock this one."); return; }
+    if (!direct && level <= LAST_LEVEL && !ask("SELECT lesson FROM progress WHERE level = ?", 1, (long)level)) { fail("Finish the lesson first."); return; }
+    if (!direct && level <= LAST_LEVEL && ask("SELECT count(DISTINCT puzzle) FROM attempts WHERE level = ? AND ok = 1", 1, (long)level) < NEED_PUZZLES) { fail("Solve three puzzles first."); return; }
     run("DELETE FROM games WHERE ended_at IS NULL", 0);
-    run("INSERT INTO games(level, human) VALUES(?,?)", 2, (long)level, (long)human);
+    run("INSERT INTO games(level, human, free) VALUES(?,?,?)", 3, (long)level, (long)human, (long)direct);
     Game g;
     load_game(db_last_id(db), &g);
     put_game(&g);
